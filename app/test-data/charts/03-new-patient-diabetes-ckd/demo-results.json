@@ -3039,34 +3039,32 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "On August 11, 2026, the diabetic eye exam showed visual acuity with correction of OD 20/25 and OS 20/30, intraocular pressure of 16 mmHg OD and 17 mmHg OS, and a dilated fundus exam with scattered dot-blot hemorrhages and microaneurysms in both eyes, more in the left eye, with no neovascularization and no clinically significant macular edema.",
+     "text": "The diabetic eye exam on August 11, 2026 showed visual acuity with correction of OD 20/25 and OS 20/30, intraocular pressure of 16 mmHg OD and 17 mmHg OS, and a dilated fundus exam with scattered dot-blot hemorrhages and microaneurysms in both eyes, more in the left eye.",
      "facts": [
       "F222",
       "F223",
-      "F224",
-      "F225",
-      "F226"
+      "F224"
      ]
     },
     {
-     "text": "OCT macula showed no diabetic macular edema in either eye, and the lens exam showed early nuclear sclerotic cataract in both eyes.",
+     "text": "There was no neovascularization, no clinically significant macular edema, and OCT macula showed no diabetic macular edema in either eye.",
      "facts": [
-      "F227",
+      "F225",
+      "F226",
+      "F227"
+     ]
+    },
+    {
+     "text": "The lens showed early nuclear sclerotic cataract in both eyes.",
+     "facts": [
       "F228"
      ]
     },
     {
-     "text": "The diagnosis was mild nonproliferative diabetic retinopathy in both eyes without macular edema and early cataract in both eyes, not visually significant.",
+     "text": "Diagnoses were mild nonproliferative diabetic retinopathy in both eyes without macular edema and early cataract in both eyes, not visually significant.",
      "facts": [
       "F229",
       "F230"
-     ]
-    },
-    {
-     "text": "The patient reported no change in vision, and the plan was to repeat the dilated exam in 12 months, sooner if vision changes.",
-     "facts": [
-      "F220",
-      "F231"
      ]
     }
    ]
@@ -3075,25 +3073,10 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "Yes, her potassium was high at 5.4 mmol/L on February 3, 2026, flagged high against the reference range of 3.5-5.1 mmol/L.",
+     "text": "Yes, her potassium was high at 5.4 mmol/L on February 3, 2026, flagged high (reference range 3.5–5.1), and she was diagnosed with mild hyperkalemia on February 10, 2026.",
      "facts": [
-      "F147"
-     ]
-    },
-    {
-     "text": "This was documented as mild hyperkalemia on February 10, 2026, noted on an ACE inhibitor with CKD.",
-     "facts": [
+      "F147",
       "F169"
-     ]
-    },
-    {
-     "text": "All other potassium values were within normal range: 4.6 on May 13, 2025, 4.9 on August 5, 2025, 4.7 on November 4, 2025, 4.8 on February 24, 2026, and 4.6 on October 13, 2026.",
-     "facts": [
-      "F4",
-      "F58",
-      "F103",
-      "F184",
-      "F239"
      ]
     }
    ]
@@ -3102,7 +3085,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "Lisinopril was 10 mg daily on May 20, 2025, then increased to 20 mg daily that same day for BP and albuminuria.",
+     "text": "Lisinopril was 10 mg PO daily on May 20, 2025, then increased to 20 mg daily that same day for BP and albuminuria.",
      "facts": [
       "F30",
       "F45"
@@ -3118,12 +3101,12 @@
      ]
     },
     {
-     "text": "On February 10, 2026, lisinopril was reduced from 20 mg to 10 mg daily for potassium 5.4, and it remained at 10 mg daily as of October 20, 2026.",
+     "text": "On February 10, 2026, lisinopril was reduced from 20 mg to 10 mg PO daily for potassium 5.4, and it remained 10 mg daily on May 19, 2026 and October 20, 2026.",
      "facts": [
       "F160",
       "F178",
-      "F180",
       "F181",
+      "F214",
       "F257"
      ]
     }
@@ -3133,7 +3116,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "The record lists NKDA on May 20, 2025 and August 12, 2025, but documents a sulfa allergy causing rash on November 11, 2025, February 10, 2026, May 19, 2026, and October 20, 2026. See conflict C2.",
+     "text": "The record lists NKDA on May 20, 2025 and August 12, 2025, but starting November 11, 2025 it documents a sulfa allergy with rash, and this appears consistently on February 10, 2026, May 19, 2026, and October 20, 2026. See conflict C2.",
      "facts": [
       "F33",
       "F81",
@@ -3150,10 +3133,19 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "Her most recent hemoglobin A1c was 8.1% on November 4, 2025.",
+     "text": "Her most recent A1c was 8.1% on November 4, 2025.",
      "facts": [
       "F100",
       "F108"
+     ]
+    },
+    {
+     "text": "An A1c was not performed on February 3, 2026, and on October 13, 2026 the A1c was not performed with insufficient specimen and recollection requested.",
+     "facts": [
+      "F154",
+      "F243",
+      "F244",
+      "F247"
      ]
     }
    ]

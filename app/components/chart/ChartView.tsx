@@ -289,7 +289,7 @@ export function ChartView({ initialChart, readOnly, formerProvider, chunkCount, 
                     </div>
                   ) : null}
                   <p className="text-[12px] text-graphite">
-                    M1 answers from the {facts.length} facts only, never the pages. Plain code checks every sentence against the facts it cites; a sentence that fails twice is removed. {chart.demo ? "" : "About $0.03 a question."}
+                    M1 answers from the facts only, never the pages. Plain code checks every sentence against the facts it cites; a sentence that fails twice is removed. {chart.demo ? "" : "About $0.03 a question."}
                   </p>
                 </form>
               ) : null}

@@ -3846,19 +3846,24 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He is on apixaban 5 mg BID, listed as a medication on January 15, 2025, April 10, 2025, July 1, 2025, and November 25, 2025.",
+     "text": "He is on apixaban 5 mg BID, listed on January 15, 2025, April 10, 2025, and July 1, 2025.",
      "facts": [
       "F13",
       "F40",
-      "F70",
-      "F214"
+      "F70"
      ]
     },
     {
-     "text": "Apixaban was held on November 19, 2025, and resumed at 5 mg BID on November 23, 2025.",
+     "text": "Apixaban was held on November 19, 2025 and resumed at 5 mg BID on November 23, 2025.",
      "facts": [
       "F109",
       "F201"
+     ]
+    },
+    {
+     "text": "Apixaban 5 mg BID was again listed at discharge on November 25, 2025.",
+     "facts": [
+      "F214"
      ]
     }
    ]
@@ -3875,7 +3880,7 @@
      ]
     },
     {
-     "text": "No other pelvic fracture was identified; the right hip was intact with mild joint space narrowing, and the sacroiliac joints and pubic symphysis were intact.",
+     "text": "No other fracture of the pelvis was seen; the right hip was intact with mild joint space narrowing, and the sacroiliac joints and pubic symphysis were intact.",
      "facts": [
       "F142",
       "F143",
@@ -3901,12 +3906,12 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He underwent a left hip cemented bipolar hemiarthroplasty via anterolateral approach on November 21, 2025, performed by Dr. Kevin Sato for a displaced left femoral neck fracture (Garden IV).",
+     "text": "He underwent a left hip cemented bipolar hemiarthroplasty via an anterolateral approach on November 21, 2025, performed by Dr. Sato for a displaced left femoral neck fracture (Garden IV).",
      "facts": [
       "F183",
       "F196",
       "F182",
-      "F181"
+      "F147"
      ]
     }
    ]
@@ -3915,7 +3920,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "His 25-OH vitamin D level was 18 ng/mL (low), measured on May 12, 2026.",
+     "text": "His 25-OH vitamin D level was 18 ng/mL (low) on May 12, 2026.",
      "facts": [
       "F332"
      ]
@@ -3926,32 +3931,43 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "His gait was normal on January 15, 2025 and steady on July 1, 2025; noted on November 20, 2025, he was independent in ADLs and ambulation without device before the fall.",
+     "text": "Before the fracture, his gait was normal on January 15, 2025 and steady on July 1, 2025.",
      "facts": [
       "F24",
-      "F79",
-      "F177"
+      "F79"
      ]
     },
     {
-     "text": "On November 20, 2025, he was unable to bear weight with severe left hip pain, and on November 25, 2025, he walked 40 ft with a rolling walker requiring moderate assist.",
+     "text": "He was independent in ambulation without a device before the fall, noted on November 20, 2025, and this was restated on November 25, 2025.",
      "facts": [
-      "F111",
+      "F177",
+      "F231"
+     ]
+    },
+    {
+     "text": "On November 25, 2025, he walked 40 ft with a rolling walker requiring moderate assist.",
+     "facts": [
       "F213",
       "F235"
      ]
     },
     {
-     "text": "By December 19, 2025, he ambulated 150 ft with a rolling walker at supervision, used the walker for all walking, and completed the Timed Up and Go in 24 seconds.",
+     "text": "By December 19, 2025, he ambulated 150 ft with a rolling walker at a supervision level, with a Timed Up and Go of 24 seconds.",
      "facts": [
       "F255",
       "F261"
      ]
     },
     {
-     "text": "On January 6, 2026, he was using a rolling walker at home with no falls, and by May 12, 2026, he walked with a single-point cane indoors and outdoors with a Timed Up and Go of 16 seconds.",
+     "text": "On January 6, 2026, he was using a rolling walker at home with no falls and a mild lateral hip ache after walking.",
      "facts": [
-      "F276",
+      "F275",
+      "F276"
+     ]
+    },
+    {
+     "text": "By May 12, 2026, he walked with a single-point cane indoors and outdoors, and his Timed Up and Go was 16 seconds.",
+     "facts": [
       "F292",
       "F293"
      ]
@@ -3977,7 +3993,14 @@
      "text": "He was admitted to the hospitalist service on November 20, 2025 after a fall with a left femoral neck fracture, and then admitted to inpatient rehabilitation at Willow Creek Rehabilitation Center on November 25, 2025 after his hemiarthroplasty.",
      "facts": [
       "F136",
-      "F226"
+      "F226",
+      "F222"
+     ]
+    },
+    {
+     "text": "The inpatient rehabilitation stay lasted 24 days, with discharge on December 19, 2025.",
+     "facts": [
+      "F253"
      ]
     }
    ]

@@ -3419,15 +3419,18 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "The transthoracic echo on August 3, 2026 showed an LVEF (biplane Simpson's) of 30%.",
+     "text": "The transthoracic echo on August 3, 2026 showed an LVEF of 30% (biplane Simpson's).",
      "facts": [
       "F136"
      ]
     },
     {
-     "text": "This EF of 30% was documented in the admission diagnosis on August 2, 2026 and referenced in subsequent notes through August 14, 2026.",
+     "text": "This EF of 30% was documented in the admission diagnosis on August 2, 2026 and referenced in subsequent notes on August 3, August 5, August 6, and August 14, 2026.",
      "facts": [
       "F109",
+      "F168",
+      "F198",
+      "F239",
       "F282"
      ]
     }
@@ -3437,7 +3440,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He is allergic to penicillin, which causes hives, noted on August 2, 2026, August 7, 2026, and August 14, 2026.",
+     "text": "He has a documented allergy to penicillin, which causes hives, noted on August 2, 2026, August 7, 2026, and August 14, 2026.",
      "facts": [
       "F26",
       "F266",
@@ -3450,7 +3453,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He denied chest pain on August 2, 2026, August 3, 2026, August 5, 2026, August 6, 2026, and August 14, 2026.",
+     "text": "He denied chest pain on August 2, 2026, and again on August 3, August 5, August 6, and August 14, 2026.",
      "facts": [
       "F15",
       "F154",
@@ -3460,11 +3463,13 @@
      ]
     },
     {
-     "text": "High-sensitivity troponin T was 12 ng/L then 14 ng/L at 2 hours on August 2, 2026, both negative, and the record states ACS was unlikely.",
+     "text": "High-sensitivity troponin T was 12 ng/L and then 14 ng/L at 2 hours on August 2, 2026, both negative, and the record states ACS was unlikely.",
      "facts": [
       "F64",
-      "F70",
-      "F95"
+      "F83",
+      "F84",
+      "F95",
+      "F70"
      ]
     },
     {
@@ -3481,7 +3486,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "His Hemoglobin A1c was 7.2% on August 14, 2026.",
+     "text": "His hemoglobin A1c was 7.2% (high) on August 14, 2026.",
      "facts": [
       "F318"
      ]
@@ -3492,7 +3497,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "BNP was 1,840 pg/mL on August 2, 2026, and fell to 620 pg/mL on August 6, 2026.",
+     "text": "BNP was 1,840 pg/mL on August 2, 2026 (admission) and fell to 620 pg/mL on August 6, 2026.",
      "facts": [
       "F63",
       "F82",
@@ -3507,19 +3512,10 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He was on metoprolol tartrate 25 mg BID as of August 2, 2026, which was stopped and converted to metoprolol succinate 50 mg daily on August 5, 2026.",
+     "text": "As of August 14, 2026, he is on metoprolol succinate 25 mg daily; on August 7, 2026, the dose was metoprolol succinate ER 50 mg daily, with no dose change documented in between. See conflict C2.",
      "facts": [
-      "F51",
-      "F201",
-      "F202",
-      "F217"
-     ]
-    },
-    {
-     "text": "The discharge prescription on August 7, 2026 listed metoprolol succinate ER 50 mg tablet, 1 tab PO daily, but the August 14, 2026 note lists metoprolol succinate 25 mg daily, with no dose change documented. See conflict C2.",
-     "facts": [
-      "F257",
-      "F289"
+      "F289",
+      "F257"
      ]
     }
    ]
@@ -3528,11 +3524,13 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "Lisinopril was stopped on August 3, 2026 after the 09:00 AM dose, listed as STOP on August 7, 2026 with the instruction not to take it with sacubitril/valsartan, and the lisinopril profile was inactivated per hospital discharge prescriptions, yet lisinopril 20 mg daily is listed on August 14, 2026, with no restart documented.",
+     "text": "Lisinopril was stopped on August 3, 2026 after the 09:00 AM dose, and the discharge instructions on August 7, 2026 confirm lisinopril 20 mg daily was stopped and should not be taken with sacubitril/valsartan, yet lisinopril 20 mg daily is listed on August 14, 2026, with no restart documented.",
      "facts": [
       "F173",
+      "F180",
       "F264",
       "F278",
+      "F280",
       "F293"
      ]
     }

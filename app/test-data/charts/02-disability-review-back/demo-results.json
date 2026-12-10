@@ -3823,19 +3823,15 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "The MRI lumbar spine without contrast on November 20, 2025 showed multilevel lumbar degenerative disc disease most pronounced at L4-L5, with disc desiccation and moderate loss of disc height at L4-L5, Type 2 Modic endplate changes at L4-L5, and mild facet arthropathy at L4-L5.",
+     "text": "The lumbar MRI without contrast on November 20, 2025 showed multilevel lumbar degenerative disc disease most pronounced at L4-L5, with an L4-L5 broad-based disc bulge and superimposed left paracentral disc protrusion extending into the left lateral recess, contacting and posteriorly displacing the traversing left L5 nerve root, with moderate left lateral recess stenosis, mild central canal stenosis, mild bilateral foraminal narrowing, mild facet arthropathy, and Type 2 Modic endplate changes.",
      "facts": [
       "F34",
       "F35",
+      "F36",
       "F38",
       "F40",
-      "F42"
-     ]
-    },
-    {
-     "text": "At L4-L5 there was a broad-based disc bulge with a superimposed left paracentral disc protrusion extending into the left lateral recess, contacting and posteriorly displacing the traversing left L5 nerve root, with moderate left lateral recess stenosis, mild central canal stenosis, and mild bilateral foraminal narrowing.",
-     "facts": [
       "F41",
+      "F42",
       "F43",
       "F44",
       "F45"
@@ -3848,7 +3844,7 @@
      ]
     },
     {
-     "text": "At L5-S1 there was disc desiccation and a mild disc bulge without nerve root contact, mild bilateral facet arthropathy, and patent foramina.",
+     "text": "L5-S1 showed disc desiccation and a mild disc bulge without nerve root contact, with mild bilateral facet arthropathy and patent foramina.",
      "facts": [
       "F46",
       "F47",
@@ -3863,24 +3859,22 @@
     {
      "text": "The EMG/NCS on December 8, 2025 showed electrodiagnostic evidence of a left L5 radiculopathy with active denervation and chronic reinnervation, with chronic reinnervation changes suggesting a component that predates the 10/30/2025 injury.",
      "facts": [
-      "F51",
       "F65",
       "F66"
      ]
     },
     {
-     "text": "Left peroneal motor (EDB), tibial motor (AH), sural sensory, superficial peroneal sensory, and tibial H-reflex were all normal, with right peroneal motor and right sural normal for comparison.",
+     "text": "Left peroneal motor (EDB) was normal (latency 4.8 ms, amplitude 3.9 mv, conduction velocity 44 m/s), left tibial motor (AH) was normal (latency 4.2 ms, amplitude 9.6 mv, conduction velocity 45 m/s), left sural sensory was normal (amplitude 11 uV, latency 3.4 ms), left superficial peroneal sensory was normal (amplitude 9 uV), and left tibial H-reflex was normal (30.2 ms, symmetric with right).",
      "facts": [
       "F52",
       "F53",
       "F54",
       "F55",
-      "F56",
-      "F57"
+      "F56"
      ]
     },
     {
-     "text": "Needle EMG was abnormal in left tibialis anterior (1+ fibrillations and positive sharp waves, reduced recruitment, large polyphasic motor units), extensor hallucis longus (1+ fibrillations, large motor units), peroneus longus (large motor units, reduced recruitment), tibialis posterior (large motor units), gluteus medius (large motor units, no spontaneous activity), and L5 paraspinals (1+ positive sharp waves); medial gastrocnemius and vastus medialis were normal.",
+     "text": "Needle EMG showed 1+ fibrillations and positive sharp waves with reduced recruitment and large polyphasic motor units in the left tibialis anterior, 1+ fibrillations with large motor units in the left EHL, large motor units with reduced recruitment in the left peroneus longus, large motor units in the left tibialis posterior and gluteus medius, and 1+ positive sharp waves in the left L5 paraspinals; medial gastrocnemius and vastus medialis were normal.",
      "facts": [
       "F58",
       "F59",
@@ -3909,19 +3903,6 @@
      "facts": [
       "F257"
      ]
-    },
-    {
-     "text": "It was started on December 15, 2025 as gabapentin 300 mg qHS with a plan to titrate to 300 mg TID.",
-     "facts": [
-      "F84"
-     ]
-    },
-    {
-     "text": "By February 2, 2026 he was on gabapentin 300 mg TID with some dizziness reported.",
-     "facts": [
-      "F119",
-      "F124"
-     ]
     }
    ]
   },
@@ -3929,33 +3910,26 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "The FCE on May 6, 2026 concluded the patient's overall physical demand level is LIGHT, with lifting up to 20 lb occasionally and 10 lb frequently, and that he does NOT meet the demands of Order Selector (HEAVY).",
+     "text": "The FCE on May 6, 2026 concluded the patient's overall physical demand level is LIGHT, with lifting up to 20 lb occasionally and 10 lb frequently.",
      "facts": [
-      "F241",
+      "F241"
+     ]
+    },
+    {
+     "text": "The FCE found the patient does NOT meet the demands of Order Selector (HEAVY), with gaps in lifting, repetitive bending, prolonged standing and walking.",
+     "facts": [
       "F242"
      ]
     },
     {
-     "text": "The FCE identified gaps in lifting, repetitive bending, prolonged standing and walking.",
-     "facts": [
-      "F242"
-     ]
-    },
-    {
-     "text": "The FCE recommended working within the LIGHT physical demand level with the positional limits documented, considering vocational rehabilitation for alternate work, and noted re-test is not expected to change results within 3 months.",
+     "text": "The FCE recommended working within the LIGHT physical demand level with the positional limits above and considering vocational rehabilitation for alternate work, and stated re-test is not expected to change results within 3 months.",
      "facts": [
       "F243",
       "F244"
      ]
     },
     {
-     "text": "Lifting was limited by increased left leg pain and loss of safe body mechanics at higher loads.",
-     "facts": [
-      "F231"
-     ]
-    },
-    {
-     "text": "On May 20, 2026, the treating physician established permanent work restrictions at the LIGHT physical demand level per the FCE of May 6, 2026.",
+     "text": "On May 20, 2026, the treating physician established permanent work restrictions at a LIGHT physical demand level per the FCE of 05/06/2026.",
      "facts": [
       "F262"
      ]
@@ -3966,7 +3940,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "His Oswestry Disability Index was 48% at the start of PT on February 9, 2026, and 36% at PT discharge on April 10, 2026; the goal of <30% was not met.",
+     "text": "His Oswestry Disability Index was 48% on February 9, 2026, and 36% at PT discharge on April 10, 2026; the goal of <30% was not met.",
      "facts": [
       "F149",
       "F182"
@@ -3978,7 +3952,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "On December 15, 2025, the record gives conflicting lifting restrictions: one note states no lifting over 10 lb, while another states he may lift up to 25 lb occasionally and 15 lb frequently. See conflict C2.",
+     "text": "On December 15, 2025, the record gives conflicting lifting restrictions: one note states no lifting over 10 lb, while another states may lift up to 25 lb occasionally and 15 lb frequently. See conflict C2.",
      "facts": [
       "F87",
       "F94"
@@ -3990,7 +3964,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He has had one lumbar MRI, performed without contrast on November 20, 2025.",
+     "text": "He has had one lumbar MRI, performed on November 20, 2025.",
      "facts": [
       "F34"
      ]

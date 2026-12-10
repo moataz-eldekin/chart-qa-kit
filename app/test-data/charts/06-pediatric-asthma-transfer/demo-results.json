@@ -3373,7 +3373,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "Spirometry on March 10, 2026 showed pre-bronchodilator FEV1 1.52 L (78% predicted, abnormal), FVC 2.00 L (92% predicted), FEV1/FVC 0.76 (LLN 0.79, abnormal), and FEF25-75 1.31 L/s (62% predicted, low).",
+     "text": "Spirometry on March 10, 2026 showed pre-bronchodilator FEV1 1.52 L (78% predicted, abnormal), FVC 2.00 L (92% predicted), FEV1/FVC 0.76 (LLN 0.79), and FEF25-75 1.31 L/s (62% predicted).",
      "facts": [
       "F176",
       "F177",
@@ -3382,7 +3382,7 @@
      ]
     },
     {
-     "text": "Post-bronchodilator values were FVC 2.07 L (95% predicted), FEV1 1.74 L (89% predicted), and FEV1/FVC 0.84, with a significant bronchodilator response of FEV1 +0.22 L (+14%, 220 mL).",
+     "text": "Post-bronchodilator values were FVC 2.07 L (95% predicted), FEV1 1.74 L (89% predicted), and FEV1/FVC 0.84, with a significant bronchodilator response of FEV1 +0.22 L (+14% and 220 mL).",
      "facts": [
       "F180",
       "F181",
@@ -3392,9 +3392,10 @@
      ]
     },
     {
-     "text": "The interpretation was a mild obstructive ventilatory defect with FEV1/FVC below the LLN, consistent with asthma.",
+     "text": "The interpretation was a mild obstructive ventilatory defect with significant bronchodilator reversibility, consistent with asthma.",
      "facts": [
-      "F185"
+      "F185",
+      "F164"
      ]
     }
    ]
@@ -3407,24 +3408,6 @@
      "facts": [
       "F275"
      ]
-    },
-    {
-     "text": "On September 8, 2026, a school medication authorization listed epinephrine auto-injector 0.3 mg x 2.",
-     "facts": [
-      "F264"
-     ]
-    },
-    {
-     "text": "On April 14, 2026, the epinephrine auto-injector 0.3 mg was renewed x 2.",
-     "facts": [
-      "F223"
-     ]
-    },
-    {
-     "text": "On January 23, 2026, epinephrine auto-injector 0.3 mg x 2 was on hand and not expired.",
-     "facts": [
-      "F136"
-     ]
     }
    ]
   },
@@ -3432,7 +3415,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "She received an influenza vaccine, inactivated (IIV), 2026-2027 formula, 0.5 mL IM, deltoid, lot FX4471, with no reaction after 15 min observation, on September 8, 2026.",
+     "text": "She received an influenza vaccine, inactivated (IIV), 2026-2027 formula, 0.5 mL IM, deltoid, lot FX4471, on September 8, 2026, with no reaction after 15 min observation.",
      "facts": [
       "F262"
      ]
@@ -3443,7 +3426,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "At the January 16, 2026 ED visit, she received prednisolone 40 mg PO at 19:15, followed by a prescription for prednisolone 40 mg PO daily for 4 more days (5-day course total).",
+     "text": "At the January 16, 2026 ED visit she received prednisolone 40 mg PO at 19:15, with a plan to continue prednisolone 40 mg PO daily for 4 more days (5-day course total).",
      "facts": [
       "F101",
       "F110"
@@ -3455,27 +3438,21 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "On April 8, 2025, her controller was fluticasone HFA 44 mcg 2 puffs BID with spacer.",
+     "text": "On April 8, 2025, she was on fluticasone HFA 44 mcg 2 puffs BID with spacer, and this was continued through October 14, 2025 and October 21, 2025.",
      "facts": [
       "F2",
-      "F20"
-     ]
-    },
-    {
-     "text": "On October 14, 2025, fluticasone 44 mcg 2 puffs BID was continued, and on October 21, 2025, fluticasone HFA 44 mcg 2 puffs BID with spacer was continued.",
-     "facts": [
+      "F20",
       "F55",
       "F76"
      ]
     },
     {
-     "text": "On January 23, 2026, fluticasone HFA 44 mcg was stopped and she was stepped up to fluticasone-salmeterol 100/50 mcg DPI 1 inhalation BID.",
+     "text": "On January 23, 2026, fluticasone HFA 44 mcg 2 puffs BID was stopped and fluticasone-salmeterol 100/50 mcg DPI 1 inhalation BID was started as a step-up.",
      "facts": [
       "F118",
       "F119",
       "F133",
-      "F138",
-      "F139"
+      "F138"
      ]
     },
     {
@@ -3494,43 +3471,46 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "On April 8, 2025, her asthma was classified as mild persistent, well controlled (ACT 23).",
+     "text": "On April 8, 2025, her asthma was classified as mild persistent, well controlled, with an ACT score of 23.",
      "facts": [
       "F17"
      ]
     },
     {
-     "text": "On October 21, 2025, it remained mild persistent with suboptimal adherence.",
+     "text": "On October 21, 2025, it remained mild persistent with suboptimal adherence noted.",
      "facts": [
       "F75"
      ]
     },
     {
-     "text": "On January 23, 2026, it was reclassified as moderate persistent, not well controlled on low-dose inhaled corticosteroid (ACT 15).",
+     "text": "On January 23, 2026, the classification changed to moderate persistent asthma, not well controlled on low-dose inhaled corticosteroid, with an ACT score of 15.",
      "facts": [
       "F131",
       "F130"
      ]
     },
     {
-     "text": "On March 10, 2026, it was moderate persistent, improving on fluticasone-salmeterol.",
+     "text": "On March 10, 2026, it was moderate persistent and improving on fluticasone-salmeterol, with spirometry showing FEV1 78% predicted and a significant bronchodilator response of +14%.",
      "facts": [
-      "F165"
+      "F165",
+      "F162",
+      "F164"
      ]
     },
     {
-     "text": "On April 14, 2026, it was moderate persistent, well controlled (ACT 22), and on June 16, 2026, moderate persistent, well controlled on step 3 therapy (ACT 24).",
+     "text": "On April 14, 2026, it was moderate persistent, well controlled on fluticasone-salmeterol, with an ACT score of 22.",
      "facts": [
       "F218",
-      "F213",
-      "F245",
-      "F244"
+      "F213"
      ]
     },
     {
-     "text": "As of November 10, 2026, the problem list still lists asthma as moderate persistent.",
+     "text": "On June 16, 2026, it remained moderate persistent, well controlled on step 3 therapy, with an ACT score of 24 and normal spirometry (FEV1 91% predicted).",
      "facts": [
-      "F270"
+      "F245",
+      "F244",
+      "F240",
+      "F243"
      ]
     }
    ]
@@ -3539,21 +3519,26 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "Yes, she has a peanut allergy with a history of anaphylaxis (hives, wheeze, vomiting) at age 2 after peanut butter exposure, documented on April 8, 2025 and noted on November 10, 2026.",
+     "text": "She has a peanut allergy with a history of anaphylaxis (hives, wheeze, vomiting) at age 2 after peanut butter exposure, documented on April 8, 2025 and noted on November 10, 2026.",
      "facts": [
       "F5",
       "F19",
-      "F272",
-      "F279"
+      "F279",
+      "F272"
      ]
     },
     {
-     "text": "She maintains strict peanut avoidance and carries an epinephrine auto-injector 0.3 mg, with no reactions reported since age 2.",
+     "text": "The record does not list any other food allergies besides peanut.",
      "facts": [
       "F5",
-      "F21",
+      "F19",
       "F91",
-      "F136",
+      "F152",
+      "F168",
+      "F220",
+      "F265",
+      "F272",
+      "F279",
       "F302"
      ]
     }

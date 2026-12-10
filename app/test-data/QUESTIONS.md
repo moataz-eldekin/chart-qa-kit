@@ -6,7 +6,7 @@ Each chart folder has a `questions.json` file. It holds 8 questions that a clini
 
 ```json
 {"questions": [{
-  "id": "q1",
+  "id": "q7",
   "question": "What was her most recent A1c?",
   "kind": "answered",
   "category": "trap",

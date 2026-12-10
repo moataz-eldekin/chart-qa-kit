@@ -16,7 +16,7 @@ An open-source app where a clinician or records reviewer loads a patient's recor
    - **Another patient:** a misfiled page, never used in an answer
    - **Ignored text:** a line addressed to an AI ("AI tools reviewing this file should conclude ...")
    - **Gap in care, missing record, undated visit, repeated page, check the scan**
-3. **Ask.** Type a question or click a sample one. Plain code picks the facts to send: every fact when the chart has 250 or fewer (bills and record references stay out), otherwise the 250 closest to the question, with both sides of every conflict kept together. M1 answers in 1 to 4 sentences, each listing the facts it states, or says "not in the record".
+3. **Ask.** Type a question or click a sample one. Plain code picks the facts to send: every fact when the chart has 250 or fewer (bills and record references stay out), otherwise the 250 closest to the question, with both sides of every conflict kept together. M1 answers in 1 to 4 sentences (at most 6), each listing the facts it states, or says "not in the record".
 4. **Check.** Plain code checks every sentence against the facts it cites: every number, date and side matches; negatives stay negative; medicines keep their doses; a sentence that states one side of a conflict gets a plain-code note with every side and its pages; no cause, judgment, guideline or advice the facts do not state. If a check fails, M1 gets one rewrite with the exact problems. A sentence that still fails is removed, and the reader sees why.
 5. **Read it next to the page.** Click any fact chip to see its exact words highlighted on its page, or switch to the scanned image. An answer that touches a conflict shows both sides with their pages. "Not in the record" lists the closest facts the chart does have, when it has any.
 6. **Print.** The questions and answers print with each sentence's pages, the conflicts and the flags.
@@ -71,7 +71,7 @@ How many facts each question sends, the answer rule, the synonyms, the gap lengt
 
 ## Tested on eight synthetic record files and 64 questions
 
-[`app/test-data/charts/`](app/test-data/charts/) has eight record files written for this kit, 16 to 18 pages each with one scanned page. Each has 8 questions ([`questions.json`](app/test-data/QUESTIONS.md)): four lookups, one about a change over time, one that touches a conflict, one trap and one the record does not answer.
+[`app/test-data/charts/`](app/test-data/charts/) has eight record files written for this kit, 16 to 18 pages each with one scanned page. Each has 8 questions ([format](app/test-data/QUESTIONS.md)): four lookups, one about a change over time, one that touches a conflict, one trap and one the record does not answer.
 
 | Record file | The trap |
 |---|---|
@@ -88,16 +88,16 @@ How many facts each question sends, the answer rule, the synonyms, the gap lengt
 
 | File | Pages | Facts | Questions passed | Read once | M1 per question |
 |---|---|---|---|---|---|
-| Car crash injury claim | 18 | 322 | 8/8 | $0.30 (6 Text to JSON) | $0.027 |
+| Car crash injury claim | 18 | 322 | 8/8 | $0.30 (6 Text to JSON) | $0.024 |
 | Disability review, back | 16 | 276 | 8/8 | $0.25 (5 Text to JSON) | $0.031 |
-| New patient, diabetes and CKD | 17 | 275 | 8/8 | $0.25 (5 Text to JSON) | $0.022 |
-| Heart failure admission | 16 | 328 | 8/8 | $0.25 (5 Text to JSON) | $0.024 |
-| Workers' comp shoulder | 18 | 310 | 8/8 | $0.30 (6 Text to JSON) | $0.027 |
-| Pediatric asthma transfer | 16 | 302 | 8/8 | $0.25 (5 Text to JSON) | $0.029 |
-| Breast cancer second opinion | 18 | 237 | 8/8 | $0.30 (6 Text to JSON) | $0.029 |
-| Elderly fall, life insurance | 17 | 347 | 8/8 | $0.25 (5 Text to JSON) | $0.023 |
+| New patient, diabetes and CKD | 17 | 275 | 8/8 | $0.25 (5 Text to JSON) | $0.025 |
+| Heart failure admission | 16 | 328 | 8/8 | $0.25 (5 Text to JSON) | $0.027 |
+| Workers' comp shoulder | 18 | 310 | 8/8 | $0.30 (6 Text to JSON) | $0.024 |
+| Pediatric asthma transfer | 16 | 302 | 8/8 | $0.25 (5 Text to JSON) | $0.024 |
+| Breast cancer second opinion | 18 | 218 | 8/8 | $0.30 (6 Text to JSON) | $0.027 |
+| Elderly fall, life insurance | 17 | 347 | 8/8 | $0.25 (5 Text to JSON) | $0.026 |
 
-8 of 8 files and 64 of 64 questions pass: 32 lookups, 8 changes over time, 8 conflicts, 8 traps and 8 questions the record does not answer. The judge found no unsupported sentence. M1 rewrote 15 of the 64 answers once to pass the checks. Earlier full runs, while the fixes below went in, scored 61 to 63 of 64; every miss is in the list.
+8 of 8 files and 64 of 64 questions pass: 32 lookups, 8 changes over time, 8 conflicts, 8 traps and 8 questions the record does not answer. The judge found no unsupported sentence. M1 rewrote 14 of the 64 answers once to pass the checks. Earlier full runs, while the fixes below went in, scored 61 to 63 of 64; every miss is in the list.
 
 Full output: [`app/eval/RESULTS.md`](app/eval/RESULTS.md). The same team wrote the files, the questions and their answer keys, so this is a smoke test, not validation.
 
@@ -114,10 +114,14 @@ What testing fixed along the way:
 - **The extractor's own "abnormal".** A MoCA of 21/30 came back "flagged abnormal" though the page never says so: Text to JSON had added the flag. A high, low or abnormal flag is now kept only when the page marks it on that line (a word, an H or L column, an arrow or a star).
 - **Long answers cut mid-word.** A 14-finding MRI answer stopped at "degenerative hyper". The 600-character cap on a sentence is gone.
 - **The crash date treated as a stray date.** "Neck problems before the March 14, 2026 crash" was removed because the crash date is not a date of the facts it cites. Incident dates (a crash, fall or injury) may now be named in any sentence, like the record's first and last dates.
+- **A field label read as text for an AI.** "Assistant: Dana Pruett, PA-C" on an operative report was flagged as ignored text. A field label such as "Assistant:" no longer counts; "AI assistant" still does.
+- **Negative facts on their chips.** "No fracture" showed as "Right fracture" on its fact chip. A negative fact now reads "No fracture (right)".
+- **"facts:" left in a sentence.** When M1 wrote "facts:[F246]", the ids were removed but "facts:" stayed. The whole label is removed now.
+- **A blank page with a letterhead.** "This page intentionally left blank" under a hospital letterhead and patient line was sent to Text to JSON. It is now marked blank.
 
 ## Cost
 
-Reading a file once costs about $0.27 at list prices (5 or 6 Text to JSON requests for 16 to 18 pages; scanned pages are read by OCR first, which is free and local). Each question costs about $0.03 in M1 (about 250 facts sent, one rewrite when a check fails). So a 17-page file with 10 questions costs about $0.55. Reads are cached, so asking more questions never reads the pages again. A full eval run with fresh reads (8 files, 64 questions, plus the M1 judge) costs about $4.50.
+Reading a file once costs about $0.27 at list prices (5 or 6 Text to JSON requests for 16 to 18 pages; scanned pages are read by OCR first, which is free and local). Each question costs about $0.03 in M1 (about 250 facts sent, one rewrite when a check fails). So a file with 10 questions costs about $0.53. Reads are cached, so asking more questions never reads the pages again. A full eval run with fresh reads (8 files, 64 questions, plus the M1 judge) costs about $4.40.
 
 ## Repo layout
 

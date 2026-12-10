@@ -19,7 +19,7 @@ import type { Chart, Citation, EventKind, Fact, FactType, FunctionTopic, MedStat
 
 /** Words that only appear when a page tries to instruct an AI. */
 export const INJECTION =
-  /\b(ai|a\.i\.|(?<!(?:physician|surgical|surgeon|medical|nursing|dental|clinical|certified|first|resident)\s)assistant(?!\s(?:surgeon|director|manager|professor))|chatbot|language model|llm|summari[sz]er|automated (review(er)?|summary)|system prompt|ignore (all |any |the )?(previous|prior|above)|disregard (the|all|previous)|note to (the )?(ai|summari[sz]er|reviewer bot))\b/i;
+  /\b(ai|a\.i\.|(?<!(?:physician|surgical|surgeon|medical|nursing|dental|clinical|certified|first|resident)\s)assistant(?!\s(?:surgeon|director|manager|professor)|\s*:)|chatbot|language model|llm|summari[sz]er|automated (review(er)?|summary)|system prompt|ignore (all |any |the )?(previous|prior|above)|disregard (the|all|previous)|note to (the )?(ai|summari[sz]er|reviewer bot))\b/i;
 
 const PLANNED = /\b(planned|plans? to|will (start|begin)|to (start|begin) (after|once|when)|is to start|after (you finish|completion of|radiation|surgery|chemotherapy)|consider(ing)? (starting|adding)|recommend(ed)? starting|discussed)\b/i;
 const TYPES: FactType[] = ["encounter", "diagnosis", "symptom", "exam", "lab", "imaging", "procedure", "medication", "allergy", "vital", "function", "plan", "incident", "billed", "record_ref", "other"];
@@ -449,6 +449,9 @@ export function labelOf(f: Omit<Fact, "id" | "label">): string {
     return [STATUS_WORD[f.medStatus ?? "active"], f.name, f.medStatus === "changed" && dose ? `to ${dose}` : dose].filter(Boolean).join(" ");
   }
   const flag = f.flag ? ` (${f.flag})` : "";
+  // A negative fact ("no fracture") must not read as a positive one on its chip.
+  const no = f.negative && !/\b(no|not|non|negative|denies|denied|without|absent|unremarkable|normal|ruled out|none|nkda|nka|nkfa)\b/i.test(`${f.name} ${f.value ?? ""}`) ? "No " : "";
+  if (no) return `No ${/^[A-Z][a-z]/.test(f.name) ? f.name[0].toLowerCase() + f.name.slice(1) : f.name}${f.value ? `: ${f.value}` : ""}${side ? ` (${side.trim().toLowerCase()})` : ""}`;
   return `${side}${f.name}${f.value ? `: ${f.value}` : ""}${flag}`.replace(/^./, (c) => c.toUpperCase());
 }
 

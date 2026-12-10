@@ -3248,18 +3248,28 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "The MRI of the right shoulder without contrast on May 20, 2026 showed a full-thickness tear of the supraspinatus tendon at the footprint measuring 1.4 cm anteroposterior with 1.2 cm of medial retraction, mild edema in the supraspinatus muscle belly, no fatty atrophy (Goutallier grade 0-1), mild infraspinatus tendinosis without tear, intact subscapularis and teres minor, intact and normally located biceps long head, mild degenerative fraying of the superior labrum with no discrete labral tear, bone marrow edema in the greater tuberosity consistent with contusion, no fracture, mild AC joint degenerative hypertrophy, type II acromion, small subacromial-subdeltoid bursal effusion, and preserved glenohumeral cartilage.",
+     "text": "The MRI of the right shoulder without contrast on May 20, 2026 showed a full-thickness tear of the supraspinatus tendon at the footprint measuring 1.4 cm anteroposterior with 1.2 cm of medial retraction, mild edema in the supraspinatus muscle belly, no fatty atrophy (Goutallier grade 0-1), mild infraspinatus tendinosis without tear, and intact subscapularis and teres minor.",
      "facts": [
       "F74",
       "F75",
       "F76",
       "F77",
-      "F78",
+      "F78"
+     ]
+    },
+    {
+     "text": "The biceps long head was intact and normally located, the superior labrum showed mild degenerative fraying with no discrete labral tear, and there was bone marrow edema in the greater tuberosity consistent with contusion but no fracture.",
+     "facts": [
       "F79",
       "F80",
       "F81",
       "F82",
-      "F83",
+      "F83"
+     ]
+    },
+    {
+     "text": "The AC joint showed mild degenerative hypertrophy, the acromion was Type II, there was a small subacromial-subdeltoid bursal effusion, and glenohumeral cartilage was preserved.",
+     "facts": [
       "F84",
       "F85",
       "F86",
@@ -3272,7 +3282,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "After surgery on June 18, 2026, he was started on oxycodone-acetaminophen 5/325 mg 1-2 tab PO g6h PRN pain, #30.",
+     "text": "After surgery on June 18, 2026, he was started on oxycodone-acetaminophen 5/325 mg, 1-2 tab PO every 6 hours PRN pain, #30.",
      "facts": [
       "F133"
      ]
@@ -3290,7 +3300,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "He underwent a right shoulder arthroscopic rotator cuff repair (double-row suture bridge), arthroscopic subacromial decompression with acromioplasty, and limited arthroscopic debridement of the labrum on June 18, 2026.",
+     "text": "He underwent a right shoulder arthroscopic rotator cuff repair (double-row suture bridge, CPT 29827), arthroscopic subacromial decompression with acromioplasty (CPT 29826), and limited arthroscopic debridement of the labrum (CPT 29822) on June 18, 2026.",
      "facts": [
       "F118",
       "F119",
@@ -3303,21 +3313,20 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "On October 20, 2026, he was working modified duty and asked to return to full duty. facts:[F246]",
+     "text": "On October 20, 2026, he was working modified duty and asked to return to full duty.",
      "facts": [
       "F246"
      ]
     },
     {
-     "text": "On October 27, 2026, he had no restrictions, wanted to return to full duty, and was not yet at MMI. facts:[F268,F279,F281]",
+     "text": "As of October 27, 2026, he had no restrictions and was assessed as meeting the physical demands of his job as a journeyman electrician, including ladder and overhead work.",
      "facts": [
-      "F268",
-      "F279",
-      "F281"
+      "F281",
+      "F284"
      ]
     },
     {
-     "text": "He was released to full duty without restrictions effective November 2, 2026. facts:[F292,F293]",
+     "text": "He was released to full duty without restrictions effective November 2, 2026.",
      "facts": [
       "F292",
       "F293"
@@ -3329,7 +3338,7 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "His QuickDASH score was 61.4 at the initial PT evaluation on July 2, 2026, decreased to 38.6 on August 13, 2026, and was 15.9 at PT discharge on October 20, 2026.",
+     "text": "His QuickDASH score was 61.4 at the initial PT evaluation on July 2, 2026, decreased to 38.6 on August 13, 2026, and further decreased to 15.9 at PT discharge on October 20, 2026.",
      "facts": [
       "F168",
       "F216",
@@ -3342,13 +3351,11 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "The injured shoulder was the right shoulder, documented on May 6, 2026 as the body part injured in a fall from a ladder, with immediate right shoulder pain. See conflict C2.",
+     "text": "The injured shoulder was the right shoulder, documented on May 6, 2026 as the body part injured when the patient fell from a ladder and landed on his outstretched right arm.",
      "facts": [
       "F2",
-      "F7",
-      "F16",
-      "F25",
-      "F45"
+      "F4",
+      "F7"
      ]
     }
    ]
@@ -3357,11 +3364,27 @@
    "status": "answered",
    "sentences": [
     {
-     "text": "No, he did not break anything in the fall; the right shoulder x-ray on May 6, 2026 showed no acute fracture or dislocation, and the MRI on May 20, 2026 also showed no fracture.",
+     "text": "No, he did not break anything in the fall.",
      "facts": [
       "F23",
       "F33",
       "F83",
+      "F89"
+     ]
+    },
+    {
+     "text": "X-ray of the right shoulder on May 6, 2026 showed no acute fracture or dislocation, and MRI on May 20, 2026 also showed no fracture.",
+     "facts": [
+      "F23",
+      "F33",
+      "F83"
+     ]
+    },
+    {
+     "text": "The MRI did show a greater tuberosity bone contusion and a full-thickness supraspinatus tendon tear.",
+     "facts": [
+      "F82",
+      "F74",
       "F89"
      ]
     }

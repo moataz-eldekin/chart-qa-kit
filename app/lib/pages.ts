@@ -103,7 +103,7 @@ export function markPages(pages: Page[]): Page[] {
   const seenBody = new Map<string, number>();
   return pages.map((p) => {
     const t = norm(p.text);
-    if (t.length < 20 || (t.length < 120 && /intentionally (left )?blank/.test(t))) return { ...p, status: "blank", note: "No clinical text on this page." };
+    if (t.length < 20 || (t.length < 250 && /intentionally (left )?blank/.test(t))) return { ...p, status: "blank", note: "No clinical text on this page." };
     const first = seen.get(t);
     if (first && t.length > 100) return { ...p, status: "duplicate", duplicateOf: first, note: `Word for word the same as page ${first}. Not read again.` };
     seen.set(t, p.n);
