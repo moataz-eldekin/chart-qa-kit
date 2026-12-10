@@ -450,8 +450,10 @@ export function labelOf(f: Omit<Fact, "id" | "label">): string {
   }
   const flag = f.flag ? ` (${f.flag})` : "";
   // A negative fact ("no fracture") must not read as a positive one on its chip.
-  const no = f.negative && !/\b(no|not|non|negative|denies|denied|without|absent|unremarkable|normal|ruled out|none|nkda|nka|nkfa)\b/i.test(`${f.name} ${f.value ?? ""}`) ? "No " : "";
-  if (no) return `No ${/^[A-Z][a-z]/.test(f.name) ? f.name[0].toLowerCase() + f.name.slice(1) : f.name}${f.value ? `: ${f.value}` : ""}${side ? ` (${side.trim().toLowerCase()})` : ""}`;
+  const no = f.negative && !f.value && ["symptom", "exam", "imaging", "diagnosis", "lab"].includes(f.type) && !/\b(no|not|non|negative|denies|denied|without|absent|unremarkable|normal|ruled out|none|nkda|nka|nkfa)\b/i.test(`${f.name} ${f.value ?? ""}`) ? "No " : "";
+  // A negative test or sign ("Spurling test") was done and was negative, not missing.
+  if (no && /\b(test|sign|maneuver|screen)\b/i.test(f.name)) return `${side}${f.name}: negative`.replace(/^./, (c) => c.toUpperCase());
+  if (no) return `No ${/^[A-Z][a-z]/.test(f.name) ? f.name[0].toLowerCase() + f.name.slice(1) : f.name}${side ? ` (${side.trim().toLowerCase()})` : ""}`;
   return `${side}${f.name}${f.value ? `: ${f.value}` : ""}${flag}`.replace(/^./, (c) => c.toUpperCase());
 }
 

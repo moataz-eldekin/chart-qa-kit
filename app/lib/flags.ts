@@ -149,13 +149,19 @@ export function findFlags(facts: Fact[], pages: Page[], injectionPages: number[]
     sided.set(site, [...(sided.get(site) ?? []), f]);
   }
   for (const [site, list] of sided) {
-    const left = list.filter((f) => f.side === "left");
-    const right = list.filter((f) => f.side === "right");
-    if (!left.length || !right.length) continue;
-    // A page that names both sides for this body part (a spine level, both knees) is not an error.
     const pagesWith = (fs: Fact[]) => new Set(fs.flatMap((f) => f.cites.map((c) => c.page)));
+    let left = list.filter((f) => f.side === "left");
+    let right = list.filter((f) => f.side === "right");
+    if (!left.length || !right.length || /spine|back|neck|chest|abdomen/.test(site)) continue;
+    // A page that names both sides for this body part (both knees, "left arm one-handed tasks" on a
+    // right shoulder note) is not an error, so its facts are set aside. The sides still conflict when
+    // other pages name each side.
     const lp = pagesWith(left);
-    if ([...pagesWith(right)].some((n) => lp.has(n)) || /spine|back|neck|chest|abdomen/.test(site)) continue;
+    const both = new Set([...pagesWith(right)].filter((n) => lp.has(n)));
+    const elsewhere = (f: Fact) => f.cites.some((c) => !both.has(c.page));
+    left = left.filter(elsewhere);
+    right = right.filter(elsewhere);
+    if (!left.length || !right.length) continue;
     const pick = left.length <= right.length ? [left, right] : [right, left];
     let few = pick[0];
     const many = pick[1];

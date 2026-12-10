@@ -203,11 +203,12 @@ export function parseJson(text: string): unknown {
 function cleanText(t: string): string {
   return t
     // "facts:[F3, F7]" or "facts: (F3)" written into the text, label included
-    .replace(/\(?\s*\bfacts?\s*[:=]?\s*[\[(]\s*["']?F\d+["']?(\s*,\s*["']?F\d+["']?)*\s*[\])]\s*\)?/gi, "")
+    .replace(/\(?\s*\bfacts?\s*[:=]?\s*[\[(]\s*["']?F\d+["']?(\s*,\s*["']?F\d+["']?)*\s*[\])]\s*\)?/gi, " ")
     .replace(/\[\s*["']?F\d+["']?(\s*,\s*["']?F\d+["']?)*\s*\]/g, "")
     .replace(/\(\s*["']?F\d+["']?(\s*,\s*["']?F\d+["']?)*\s*\)/g, "")
     // "facts: F1, F7" written into the text
-    .replace(/\(?\s*\bfacts?\s*[:=]?\s*["']?F\d+["']?(\s*,\s*["']?F\d+["']?)*\s*\)?/gi, "")
+    .replace(/\(?\s*\bfacts?\s*[:=]?\s*["']?F\d+["']?(\s*,\s*["']?F\d+["']?)*\s*\)?/gi, " ")
+    .replace(/[\u2013\u2014]/g, "-")
     .replace(/\s+/g, " ")
     .replace(/\s+([.,;:!?])/g, "$1")
     .trim();
