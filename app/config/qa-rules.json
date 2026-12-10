@@ -1,0 +1,247 @@
+{
+  "_about": "Plain-code rules for Chart Q&A. Edit them here. No model reads this file except answerRule, which goes into the M1 prompt.",
+  "gapDays": 60,
+  "_gapDays": "Two visits more than this many days apart are flagged as a gap in care.",
+  "doseWindowDays": 120,
+  "_doseWindowDays": "A medicine listed with a different dose within this many days, with no documented change, is flagged as a conflict.",
+  "stableFindings": [
+    {
+      "name": "blood type",
+      "match": "\\b(blood type|ABO)\\b"
+    }
+  ],
+  "_stableFindings": "Findings that should not change between documents. Two different values are flagged as a conflict (the provider decides which is right; the app never picks one).",
+  "maxFacts": 250,
+  "_maxFacts": "A chart with this many facts or fewer sends every fact with each question. A larger chart sends the facts closest to the question (plain-code word match, see synonyms), plus every fact in a conflict with one of them.",
+  "maxSentences": 6,
+  "_maxSentences": "The most sentences an answer may have.",
+  "answerRule": "Answer in 1 to 4 short sentences. Lead with the direct answer. Give each value with its date. When the question asks for the latest or current value, give the one with the latest date and say its date.",
+  "synonyms": {
+    "a1c": [
+      "hba1c",
+      "hemoglobin a1c",
+      "glycated"
+    ],
+    "sugar": [
+      "glucose",
+      "a1c",
+      "hba1c"
+    ],
+    "kidney": [
+      "renal",
+      "egfr",
+      "creatinine",
+      "ckd",
+      "bun",
+      "nephro"
+    ],
+    "heart": [
+      "cardiac",
+      "ejection",
+      "ef",
+      "echo",
+      "bnp",
+      "troponin",
+      "cardio"
+    ],
+    "ef": [
+      "ejection fraction",
+      "lvef",
+      "echo"
+    ],
+    "bp": [
+      "blood pressure"
+    ],
+    "pulse": [
+      "heart rate",
+      "hr"
+    ],
+    "allergic": [
+      "allergy",
+      "allergies",
+      "nkda",
+      "reaction"
+    ],
+    "allergy": [
+      "allergic",
+      "allergies",
+      "nkda",
+      "reaction"
+    ],
+    "medicine": [
+      "medication",
+      "meds",
+      "drug",
+      "dose",
+      "mg",
+      "tablet",
+      "prescribed"
+    ],
+    "medication": [
+      "medicine",
+      "meds",
+      "drug",
+      "dose",
+      "mg",
+      "prescribed"
+    ],
+    "meds": [
+      "medication",
+      "medicine",
+      "drug",
+      "dose",
+      "mg"
+    ],
+    "taking": [
+      "medication",
+      "dose",
+      "mg"
+    ],
+    "scan": [
+      "mri",
+      "ct",
+      "x-ray",
+      "xray",
+      "radiograph",
+      "ultrasound",
+      "imaging"
+    ],
+    "imaging": [
+      "mri",
+      "ct",
+      "x-ray",
+      "xray",
+      "radiograph",
+      "ultrasound",
+      "echo",
+      "mammogram"
+    ],
+    "xray": [
+      "x-ray",
+      "radiograph"
+    ],
+    "surgery": [
+      "surgical",
+      "operation",
+      "procedure",
+      "repair",
+      "arthroscopy",
+      "ectomy",
+      "plasty"
+    ],
+    "operation": [
+      "surgery",
+      "procedure"
+    ],
+    "work": [
+      "duty",
+      "restriction",
+      "restrictions",
+      "lifting",
+      "job",
+      "return to work"
+    ],
+    "restriction": [
+      "restrictions",
+      "duty",
+      "lifting",
+      "limit"
+    ],
+    "lift": [
+      "lifting",
+      "pounds",
+      "lbs",
+      "lb"
+    ],
+    "smoke": [
+      "smoking",
+      "smoker",
+      "tobacco",
+      "cigarette",
+      "pack"
+    ],
+    "smoking": [
+      "smoker",
+      "tobacco",
+      "cigarette",
+      "pack"
+    ],
+    "fall": [
+      "fell",
+      "falls",
+      "fall risk"
+    ],
+    "breathing": [
+      "asthma",
+      "inhaler",
+      "respiratory",
+      "peak flow",
+      "oxygen",
+      "albuterol",
+      "wheez"
+    ],
+    "cancer": [
+      "carcinoma",
+      "tumor",
+      "malignant",
+      "grade",
+      "stage",
+      "pathology",
+      "biopsy"
+    ],
+    "tumor": [
+      "carcinoma",
+      "mass",
+      "grade",
+      "stage",
+      "size"
+    ],
+    "pain": [
+      "pain score",
+      "nrs",
+      "ache"
+    ],
+    "vaccine": [
+      "vaccination",
+      "immunization",
+      "shot",
+      "dose"
+    ],
+    "weight": [
+      "kg",
+      "lb",
+      "bmi"
+    ],
+    "diagnosis": [
+      "diagnosed",
+      "assessment",
+      "impression",
+      "dx"
+    ],
+    "seen": [
+      "visit",
+      "encounter",
+      "appointment"
+    ],
+    "visit": [
+      "encounter",
+      "appointment",
+      "seen"
+    ],
+    "admitted": [
+      "admission",
+      "hospital",
+      "inpatient"
+    ],
+    "discharged": [
+      "discharge"
+    ],
+    "result": [
+      "results",
+      "showed",
+      "finding",
+      "impression"
+    ]
+  },
+  "_synonyms": "Words that mean the same in a question and a record, for the plain-code match that picks the closest facts."
+}

@@ -1,0 +1,3567 @@
+{
+ "chunks": {
+  "ce13498dd5f33b3f": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-11-12",
+     "time_of_service": null,
+     "event_kind": "not_medical",
+     "author": null,
+     "facility": "Maplewood Family Pediatrics"
+    },
+    {
+     "page": 2,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Patient Summary - Problem List, Medications, Allergies",
+     "date_of_service": "2026-11-10",
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": null,
+     "facility": "Maplewood Family Pediatrics"
+    },
+    {
+     "page": 3,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Well Child Visit - 8 Years",
+     "date_of_service": "2025-04-08",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Sarah Lindqvist, MD",
+     "facility": "Maplewood Family Pediatrics"
+    },
+    {
+     "page": 4,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2025-10-14",
+     "time_of_service": "21:12",
+     "event_kind": "emergency",
+     "author": "Marco Ellison, MD (Pediatric Emergency Medicine)",
+     "facility": "Northgate Children's Hospital"
+    }
+   ],
+   "facts": [
+    {
+     "page": 1,
+     "type": "record_ref",
+     "name": "Records transfer per parent authorization",
+     "value": "Enclosed: patient summary, office notes, emergency department records, pulmonology consult and spirometry, asthma action plan, immunization record and growth/vitals",
+     "date": "2026-11-05",
+     "negative": false,
+     "quote": "Records transfer per parent authorization signed 11/05/2026 by Erin Brennan (mother)."
+    },
+    {
+     "page": 1,
+     "type": "allergy",
+     "name": "Peanut allergy",
+     "value": "patient carries an epinephrine auto-injector for peanut allergy",
+     "date": null,
+     "negative": false,
+     "quote": "the patient carries an epinephrine auto-injector for peanut allergy"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Asthma, moderate persistent (J45.40)",
+     "value": "Diagnosed age 5",
+     "date": null,
+     "negative": false,
+     "quote": "Asthma, moderate persistent (J45.40). Diagnosed age 5."
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Atopic dermatitis (L20.9)",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Atopic dermatitis (L20.9)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Peanut allergy with history of anaphylaxis (Z91.010)",
+     "value": "Anaphylaxis at age 2 after peanut butter exposure",
+     "date": null,
+     "negative": false,
+     "quote": "Peanut allergy with history of anaphylaxis (Z91.010). Anaphylaxis at age 2 after peanut butter exposure."
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Allergic rhinitis, seasonal (J30.2)",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Allergic rhinitis, seasonal (J30.2)"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Fluticasone-salmeterol 100/50 mcg DPI",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "started",
+     "dose": "1 inhalation BID",
+     "quote": "Fluticasone-salmeterol 100/50 mcg DPI, 1 inhalation BID (started 01/23/2026)"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Albuterol HFA 90 mcg",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "2 puffs with spacer q4h PRN wheeze/cough; 2 puffs 15 min before exercise",
+     "quote": "Albuterol HFA 90 mcg, 2 puffs with spacer q4h PRN wheeze/cough; 2 puffs 15 min before exercise"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Epinephrine auto-injector 0.3 mg",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "IM PRN anaphylaxis, 2-pack (home and school)",
+     "quote": "Epinephrine auto-injector 0.3 mg IM PRN anaphylaxis, 2-pack (home and school)"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Cetirizine 5 mg",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "PO daily",
+     "quote": "Cetirizine 5 mg PO daily"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Hydrocortisone 2.5% ointment",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "BID PRN eczema flares (max 7 days)",
+     "quote": "Hydrocortisone 2.5% ointment BID PRN eczema flares (max 7 days)"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Emollient (petrolatum-based)",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "BID",
+     "quote": "Emollient (petrolatum-based) BID"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Fluticasone HFA 44 mcg",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "2 puffs BID with spacer",
+     "quote": "Fluticasone HFA 44 mcg, 2 puffs BID with spacer (stopped 01/23/2026, stepped up)"
+    },
+    {
+     "page": 2,
+     "type": "allergy",
+     "name": "Peanut",
+     "value": "anaphylaxis (hives, wheeze, vomiting)",
+     "date": null,
+     "negative": false,
+     "quote": "Peanut: anaphylaxis (hives, wheeze, vomiting)"
+    },
+    {
+     "page": 2,
+     "type": "record_ref",
+     "name": "Pulmonology specialist",
+     "value": "Hannah Weiss, MD, Northgate Pediatric Pulmonology",
+     "date": null,
+     "negative": false,
+     "quote": "Pulmonology: Hannah Weiss, MD, Northgate Pediatric Pulmonology"
+    },
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Well Child Visit - 8 Years",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Well Child Visit - 8 Years"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Asthma well controlled",
+     "value": "Uses albuterol about once a month, mostly with colds",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Asthma well controlled on fluticasone 44 mcg 2 puffs BID with spacer."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "No ED visits or oral steroids in the past year",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": true,
+     "quote": "No ED visits or oral steroids in the past year."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Eczema mild, flares in winter",
+     "value": "mild",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Eczema mild, flares in winter."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Peanut allergy: strict avoidance, no reactions since age 2",
+     "value": "no reactions since age 2",
+     "date": "2025-04-08",
+     "negative": true,
+     "quote": "Peanut allergy: strict avoidance, no reactions since age 2."
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Height",
+     "value": "128.5 cm (60th %ile)",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Ht 128.5 cm (60th %ile)"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Weight",
+     "value": "26.1 kg (63rd %ile)",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Wt 26.1 kg (63rd %ile)"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BMI",
+     "value": "15.8 (58th %ile)",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "BMI 15.8 (58th %ile)"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "98/60",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "BP 98/60"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "84",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "HR 84"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "SpO2 99%"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear, no wheeze",
+     "date": "2025-04-08",
+     "negative": true,
+     "quote": "Lungs clear, no wheeze."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Skin",
+     "value": "Mild dry patches at antecubital fossae",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Mild dry patches at antecubital fossae."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Vision screening",
+     "value": "20/20 both eyes",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Vision 20/20 both eyes."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Hearing screening",
+     "value": "pass",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Hearing pass."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Well child, 8 years",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Well child, 8 years."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Mild persistent asthma, well controlled",
+     "value": "ACT 23",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Mild persistent asthma, well controlled. ACT 23."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Atopic dermatitis, mild",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Atopic dermatitis, mild."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Peanut allergy, history of anaphylaxis",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Peanut allergy, history of anaphylaxis."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Continue fluticasone HFA 44 mcg 2 puffs BID, albuterol PRN",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Continue fluticasone HFA 44 mcg 2 puffs BID, albuterol PRN."
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Epinephrine auto-injector",
+     "value": "weight now over 25 kg, changed to 0.3 mg dose",
+     "date": "2025-04-08",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "0.3 mg",
+     "quote": "weight now over 25 kg, changed to 0.3 mg dose. Renewed x 2"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Emollients, hydrocortisone 2.5% PRN",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Emollients, hydrocortisone 2.5% PRN."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Influenza vaccine in the fall",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Influenza vaccine in the fall."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Return in 1 year or PRN",
+     "value": null,
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "Return in 1 year or PRN."
+    },
+    {
+     "page": 4,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Wheezing and cough",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Wheezing and cough."
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "URI symptoms",
+     "value": "2 days of URI symptoms, then increasing cough, wheeze and shortness of breath",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "2 days of URI symptoms, then increasing cough, wheeze and shortness of breath today"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "No fever",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": true,
+     "quote": "No fever."
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "No known peanut exposure",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": true,
+     "quote": "No known peanut exposure."
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Last oral steroid course",
+     "value": "none in past year",
+     "date": "2025-10-14",
+     "negative": true,
+     "quote": "Last oral steroid course: none in past year."
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "37.4 C",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "T 37.4 C"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "128",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "HR 128"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Respiratory rate",
+     "value": "32",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "RR 32"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "92% on room air",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "SpO2 92% on room air"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Weight",
+     "value": "27.0 kg",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Wt 27.0 kg"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "General",
+     "value": "Moderate distress, speaking in phrases",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Moderate distress, speaking in phrases."
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "Diffuse expiratory wheeze, subcostal retractions",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Diffuse expiratory wheeze, subcostal retractions."
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "PRAM score",
+     "value": "7 (moderate)",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "PRAM score 7 (moderate)."
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Albuterol 5 mg + ipratropium 0.5 mg nebulized",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "med_status": "started",
+     "dose": "x 3 back to back",
+     "quote": "Albuterol 5 mg + ipratropium 0.5 mg nebulized x 3 back to back."
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Prednisolone 40 mg",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "med_status": "started",
+     "dose": "PO given at 21:40",
+     "quote": "Prednisolone 40 mg PO given at 21:40."
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "SpO2 reassessed",
+     "value": "96% on room air",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "SpO2 96% on room air, RR 22"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Lungs reassessed",
+     "value": "mild end-expiratory wheeze, no retractions",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "mild end-expiratory wheeze, no retractions, PRAM 2"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "PRAM score reassessed",
+     "value": "2",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "PRAM 2"
+    },
+    {
+     "page": 4,
+     "type": "imaging",
+     "name": "CXR",
+     "value": "not obtained",
+     "date": "2025-10-14",
+     "negative": true,
+     "quote": "CXR not obtained."
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Acute asthma exacerbation, moderate (J45.41)",
+     "value": "triggered by viral URI",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Acute asthma exacerbation, moderate (J45.41), triggered by viral URI."
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Prednisolone 40 mg",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PO daily x 4 more days (5-day course total)",
+     "quote": "Prednisolone 40 mg PO daily x 4 more days (5-day course total)"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Albuterol HFA",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "4 puffs with spacer q4h x 48 h, then PRN",
+     "quote": "Albuterol HFA 4 puffs with spacer q4h x 48 h, then PRN"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Fluticasone 44 mcg",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "2 puffs BID",
+     "quote": "Continue fluticasone 44 mcg 2 puffs BID"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Follow up with PCP in 1 week",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Follow up with PCP in 1 week"
+    }
+   ]
+  },
+  "67caa3cc6a691c22": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Office Visit - ED Follow-up",
+     "date_of_service": "2025-10-21",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Priya Natarajan, CPNP",
+     "facility": "Maplewood Family Pediatrics"
+    },
+    {
+     "page": 6,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2026-01-16",
+     "time_of_service": "18:47",
+     "event_kind": "emergency",
+     "author": "Joanna Pike, MD (Pediatric Emergency Medicine)",
+     "facility": "Northgate Children's Hospital"
+    },
+    {
+     "page": 7,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Office Visit - ED Follow-up, Asthma Review",
+     "date_of_service": "2026-01-23",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Sarah Lindqvist, MD",
+     "facility": "Maplewood Family Pediatrics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "ED visit",
+     "value": "asthma exacerbation with viral URI",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "ED visit 10/14/2025 for asthma exacerbation with viral URI"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "prednisolone",
+     "value": null,
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "Completed 5-day prednisolone burst"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "cough",
+     "value": "nearly resolved",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Cough nearly resolved"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2025-10-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "once a day for the past 2 days",
+     "quote": "Using albuterol once a day for the past 2 days"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "fluticasone",
+     "value": null,
+     "date": "2025-10-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "44 mcg BID most days",
+     "quote": "Taking fluticasone 44 mcg BID most days"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "missed fluticasone doses",
+     "value": "about 3 missed doses a week",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "mother admits about 3 missed doses a week"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "T",
+     "value": "36.8 C",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "T 36.8 C"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "HR",
+     "value": "92",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "HR 92"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "98%",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "SpO2 98%"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Wt",
+     "value": "26.8 kg",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Wt 26.8 kg"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "lung exam",
+     "value": "clear, good air entry, no wheeze",
+     "date": "2025-10-21",
+     "negative": true,
+     "quote": "Lungs clear, good air entry, no wheeze"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Asthma exacerbation",
+     "value": "resolving",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Asthma exacerbation, resolving"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Mild persistent asthma",
+     "value": "adherence suboptimal",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Mild persistent asthma, adherence suboptimal"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "fluticasone HFA",
+     "value": null,
+     "date": "2025-10-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "44 mcg 2 puffs BID with spacer",
+     "quote": "Continue fluticasone HFA 44 mcg 2 puffs BID with spacer"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2025-10-21",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "Albuterol PRN"
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "Influenza vaccine",
+     "value": "given today",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Influenza vaccine given today"
+    },
+    {
+     "page": 5,
+     "type": "record_ref",
+     "name": "immunization record",
+     "value": null,
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "see immunization record"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "return if albuterol needed more than 2 days a week",
+     "value": "Recheck in 3 months",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Return if albuterol needed more than 2 days a week. Recheck in 3 months"
+    },
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Asthma attack",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "CC: Asthma attack"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "cough and wheeze",
+     "value": "1 day after playing outside in cold air",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Cough and wheeze for 1 day after playing outside in cold air"
+    },
+    {
+     "page": 6,
+     "type": "incident",
+     "name": "incident",
+     "value": "playing outside in cold air",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "after playing outside in cold air"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "sibling with a cold",
+     "value": "sibling at home with a cold",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "sibling at home with a cold"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "dose": "4 puffs x 2 at home without lasting relief",
+     "quote": "Albuterol 4 puffs x 2 at home without lasting relief"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "fluticasone",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": "44 mcg 2 puffs BID",
+     "quote": "Controller: fluticasone 44 mcg 2 puffs BID"
+    },
+    {
+     "page": 6,
+     "type": "allergy",
+     "name": "Peanut allergy",
+     "value": "carries epinephrine, no exposure today",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Peanut allergy, carries epinephrine, no exposure today"
+    },
+    {
+     "page": 6,
+     "type": "record_ref",
+     "name": "prior ED visit",
+     "value": "10/14/2025, second ED visit in 3 months",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "second ED visit in 3 months (prior 10/14/2025)"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "T",
+     "value": "37.1 C",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "T 37.1 C"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "HR",
+     "value": "134",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "HR 134"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "RR",
+     "value": "34",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "RR 34"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "91% on room air",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "SpO2 91% on room air"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Wt",
+     "value": "27.8 kg",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Wt 27.8 kg"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "exam",
+     "value": "Moderate distress, tripod position, diffuse wheeze, intercostal and subcostal retractions",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Moderate distress, tripod position, diffuse wheeze, intercostal and subcostal retractions"
+    },
+    {
+     "page": 6,
+     "type": "function",
+     "name": "PRAM score",
+     "value": "8",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "PRAM score 8"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "5 mg nebulized x 3",
+     "quote": "Albuterol 5 mg + ipratropium 0.5 mg nebulized x 3"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "ipratropium",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "0.5 mg nebulized x 3",
+     "quote": "Albuterol 5 mg + ipratropium 0.5 mg nebulized x 3"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "prednisolone",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg PO at 19:15",
+     "quote": "Prednisolone 40 mg PO at 19:15"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "95%",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "At 21:00 SpO2 95%, RR 26, scattered wheeze"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "RR",
+     "value": "26",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "At 21:00 SpO2 95%, RR 26, scattered wheeze"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "wheeze",
+     "value": "scattered wheeze",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "At 21:00 SpO2 95%, RR 26, scattered wheeze"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "started",
+     "dose": "neb x 1 more",
+     "quote": "albuterol neb x 1 more"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "97%",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "At 23:00 SpO2 97%, RR 20, clear"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "RR",
+     "value": "20",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "At 23:00 SpO2 97%, RR 20, clear"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "lungs",
+     "value": "clear",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "At 23:00 SpO2 97%, RR 20, clear"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Acute asthma exacerbation",
+     "value": "moderate (J45.41)",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Acute asthma exacerbation, moderate (J45.41)"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "prednisolone",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg PO daily x 4 more days (5-day course total)",
+     "quote": "Prednisolone 40 mg PO daily x 4 more days"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "albuterol HFA",
+     "value": null,
+     "date": "2026-01-16",
+     "negative": false,
+     "med_status": "active",
+     "dose": "4 puffs q4h x 48 h, then PRN",
+     "quote": "Albuterol HFA 4 puffs q4h x 48 h, then PRN"
+    },
+    {
+     "page": 6,
+     "type": "plan",
+     "name": "PCP review of controller therapy",
+     "value": "within 1 week; 2 steroid bursts in 3 months",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Recommend PCP review of controller therapy within 1 week"
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "ED visit",
+     "value": "second asthma exacerbation in 3 months",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "Seen in ED 01/16/2026, second asthma exacerbation in 3 months"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "prednisolone",
+     "value": "Finished",
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "Finished prednisolone"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "3-4 days a week",
+     "quote": "using albuterol 3-4 days a week"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "nighttime cough",
+     "value": "waking at night with cough about twice a month",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "waking at night with cough about twice a month"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "fluticasone",
+     "value": "good adherence since October",
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "44 mcg",
+     "quote": "good adherence to fluticasone 44 mcg since October"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "HR",
+     "value": "90",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "HR 90"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "98%",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "SpO2 98%"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Wt",
+     "value": "27.6 kg",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "Wt 27.6 kg"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "lung exam",
+     "value": "faint end-expiratory wheeze with forced exhalation",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "faint end-expiratory wheeze with forced exhalation"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "spacer technique",
+     "value": "correct",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "Spacer technique correct"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Asthma Control Test (child)",
+     "value": "15 (not well controlled)",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "ASTHMA CONTROL TEST (child): 15 (not well controlled)"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Moderate persistent asthma",
+     "value": "not well controlled on low-dose inhaled corticosteroid",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "Moderate persistent asthma, not well controlled on low-dose inhaled corticosteroid"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Two oral steroid bursts in 3 months",
+     "value": "10/14/2025, 01/16/2026",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "Two oral steroid bursts in 3 months (10/14/2025, 01/16/2026)"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "fluticasone HFA 44 mcg",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "STOP fluticasone HFA 44 mcg"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "fluticasone-salmeterol 100/50 mcg DPI",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "started",
+     "dose": "1 inhalation BID",
+     "quote": "START fluticasone-salmeterol 100/50 mcg DPI, 1 inhalation BID"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "albuterol HFA",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "Albuterol HFA PRN"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Referral to Northgate Pediatric Pulmonology",
+     "value": "for spirometry and evaluation",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "Referral to Northgate Pediatric Pulmonology for spirometry and evaluation"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Epinephrine auto-injector",
+     "value": "not expired",
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.3 mg x 2 on hand",
+     "quote": "Epinephrine auto-injector 0.3 mg x 2 on hand, not expired"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Recheck after pulmonology visit",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "Recheck after pulmonology visit"
+    }
+   ]
+  },
+  "ce6501ea6338ae06": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "New Patient Consultation",
+     "date_of_service": "2026-03-10",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Hannah Weiss, MD",
+     "facility": "Northgate Pediatric Pulmonology"
+    },
+    {
+     "page": 9,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Spirometry Report",
+     "date_of_service": "2026-03-10",
+     "time_of_service": null,
+     "event_kind": "lab",
+     "author": "Hannah Weiss, MD",
+     "facility": "Northgate Pediatric Pulmonology"
+    },
+    {
+     "page": 10,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Asthma Action Plan",
+     "date_of_service": "2026-03-10",
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": "Hannah Weiss, MD",
+     "facility": "Northgate Pediatric Pulmonology"
+    },
+    {
+     "page": 11,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Well Child Visit - 9 Years",
+     "date_of_service": "2026-04-14",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Sarah Lindqvist, MD",
+     "facility": "Maplewood Family Pediatrics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "encounter",
+     "name": "New Patient Consultation",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "New Patient Consultation"
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "Referring provider",
+     "value": "Sarah Lindqvist, MD",
+     "date": null,
+     "negative": false,
+     "quote": "Referred by: Sarah Lindqvist, MD"
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "ED visits",
+     "value": "2 ED visits",
+     "date": null,
+     "negative": false,
+     "quote": "Persistent asthma with 2 ED visits and 2 prednisolone bursts"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "prednisolone",
+     "value": null,
+     "date": "2025-10-01",
+     "negative": false,
+     "quote": "2 prednisolone bursts (10/2025, 01/2026)"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "prednisolone",
+     "value": null,
+     "date": "2026-01-01",
+     "negative": false,
+     "quote": "2 prednisolone bursts (10/2025, 01/2026)"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Asthma",
+     "value": "since age 5",
+     "date": null,
+     "negative": false,
+     "quote": "asthma since age 5"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "fluticasone 44 mcg",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "Stepped up from fluticasone 44 mcg to fluticasone-salmeterol"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "fluticasone-salmeterol 100/50",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "started",
+     "dose": "BID",
+     "quote": "fluticasone-salmeterol 100/50 BID on 01/23/2026"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "about once a week",
+     "quote": "albuterol about once a week"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Night waking",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "no night waking"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Asthma triggers",
+     "value": "viral infections, cold air, exercise, dust",
+     "date": null,
+     "negative": false,
+     "quote": "Triggers: viral infections, cold air, exercise, dust"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Eczema",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Atopic history: eczema"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Seasonal allergic rhinitis",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "seasonal allergic rhinitis"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Peanut anaphylaxis",
+     "value": "at age 2",
+     "date": null,
+     "negative": false,
+     "quote": "peanut anaphylaxis at age 2"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Smoke exposure",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No smoke exposure"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Family history of asthma",
+     "value": "Father had asthma as a child",
+     "date": null,
+     "negative": false,
+     "quote": "Father had asthma as a child."
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "Weight",
+     "value": "28.4 kg",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Wt 28.4 kg"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "Height",
+     "value": "131.6 cm",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Ht 131.6 cm"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "SpO2 99%"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Nasal polyps",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": true,
+     "quote": "No nasal polyps."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Lung exam",
+     "value": "clear at rest",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Lungs clear at rest."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Eczema at flexural areas",
+     "value": "mild",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Mild eczema at flexural areas."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Clubbing",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": true,
+     "quote": "No clubbing."
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Spirometry FEV1",
+     "value": "78% predicted",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FEV1 78% predicted"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Spirometry FEV1/FVC",
+     "value": "0.76",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FEV1/FVC 0.76"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Bronchodilator response",
+     "value": "FEV1 +14%",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "significant bronchodilator response (FEV1 +14%)"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Moderate persistent asthma",
+     "value": "improving on fluticasone-salmeterol, with reversible airflow obstruction",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Moderate persistent asthma, improving on fluticasone-salmeterol"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Atopic dermatitis",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Atopic dermatitis and allergic rhinitis."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Allergic rhinitis",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Atopic dermatitis and allergic rhinitis."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Peanut allergy with prior anaphylaxis",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Peanut allergy with prior anaphylaxis."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "fluticasone-salmeterol 100/50 mcg",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1 inhalation BID",
+     "quote": "Continue fluticasone-salmeterol 100/50 mcg 1 inhalation BID."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "2 puffs before exercise and q4h PRN",
+     "quote": "Albuterol 2 puffs before exercise and q4h PRN."
+    },
+    {
+     "page": 8,
+     "type": "record_ref",
+     "name": "Asthma action plan",
+     "value": "attached",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Written asthma action plan given (attached)."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Aeroallergen testing with allergist",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Recommend aeroallergen testing with allergist"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Peanut avoidance",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "continue peanut avoidance and epinephrine."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Follow up in 3 months with repeat spirometry",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Follow up in 3 months with repeat spirometry."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Pet exposure",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No pets."
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FVC pre-bronchodilator",
+     "value": "2.00 L, 92% pred",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FVC 2.00 L 92% pred"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FEV1 pre-bronchodilator",
+     "value": "1.52 L, 78% pred",
+     "date": "2026-03-10",
+     "negative": false,
+     "flag": "abnormal",
+     "quote": "FEV1 1.52 L 78% pred"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FEV1/FVC pre-bronchodilator",
+     "value": "0.76, LLN 0.79",
+     "date": "2026-03-10",
+     "negative": false,
+     "flag": "abnormal",
+     "quote": "FEV1/FVC 0.76 LLN 0.79"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FEF25-75 pre-bronchodilator",
+     "value": "1.31 L/s, 62% pred",
+     "date": "2026-03-10",
+     "negative": false,
+     "flag": "low",
+     "quote": "FEF25-75 1.31 L/s 62% pred"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FVC post-bronchodilator",
+     "value": "2.07 L, 95% pred",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FVC 2.07 L 95% pred"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FEV1 post-bronchodilator",
+     "value": "1.74 L, 89% pred",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FEV1 1.74 L 89% pred"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Spirometry FEV1/FVC post-bronchodilator",
+     "value": "0.84",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FEV1/FVC 0.84"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "FEV1 change post-bronchodilator",
+     "value": "+0.22 L (+14%)",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "FEV1 change: +0.22 L (+14%)"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Bronchodilator response",
+     "value": "FEV1 increase of 14% and 220 mL",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Significant bronchodilator response (FEV1 increase of 14% and 220 mL)"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Mild obstructive ventilatory defect",
+     "value": "FEV1/FVC below LLN, consistent with asthma",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Mild obstructive ventilatory defect."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "400 mcg via spacer, 15 min",
+     "quote": "albuterol 400 mcg via spacer, 15 min"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Personal best peak flow",
+     "value": "230 L/min",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Personal best peak flow: 230 L/min"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "fluticasone-salmeterol 100/50 mcg",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1 inhalation twice a day, every day",
+     "quote": "Fluticasone-salmeterol 100/50 mcg, 1 inhalation twice a day"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "2 puffs with spacer 15 minutes before exercise",
+     "quote": "albuterol 2 puffs with spacer 15 minutes before."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "4 puffs with spacer every 4 hours",
+     "quote": "Albuterol 4 puffs with spacer every 4 hours."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "6 puffs with spacer now, repeat every 20 minutes up to 3 times",
+     "quote": "Albuterol 6 puffs with spacer now. Repeat every 20 minutes"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "epinephrine auto-injector",
+     "value": null,
+     "date": "2026-03-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.3 mg in the outer thigh",
+     "quote": "Give EPINEPHRINE auto-injector 0.3 mg in the outer thigh FIRST"
+    },
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Well Child Visit - 9 Years",
+     "value": null,
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Well Child Visit - 9 Years"
+    },
+    {
+     "page": 11,
+     "type": "record_ref",
+     "name": "Pulmonology visit",
+     "value": "Seen by pulmonology",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Seen by pulmonology 03/10/2026."
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "fluticasone-salmeterol 100/50",
+     "value": null,
+     "date": "2026-01-23",
+     "negative": false,
+     "med_status": "active",
+     "dose": "BID",
+     "quote": "On fluticasone-salmeterol 100/50 BID since 01/23/2026."
+    },
+    {
+     "page": 11,
+     "type": "record_ref",
+     "name": "ED visit",
+     "value": "last ED visit 01/16/2026",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "No ED visits since 01/16/2026."
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-04-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "before soccer only",
+     "quote": "Albuterol before soccer only."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Night waking",
+     "value": null,
+     "date": "2026-04-14",
+     "negative": true,
+     "quote": "No night waking."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Eczema",
+     "value": "mild",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Eczema mild."
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Peanut reactions",
+     "value": null,
+     "date": "2026-04-14",
+     "negative": true,
+     "quote": "No peanut reactions."
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Height",
+     "value": "134.0 cm, 64th %ile",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Ht 134.0 cm (64th %ile)"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Weight",
+     "value": "29.4 kg, 66th %ile",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Wt 29.4 kg (66th %ile)"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "BMI",
+     "value": "16.4, 62nd %ile",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "BMI 16.4 (62nd %ile)"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "102/64",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "BP 102/64"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "82",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "HR 82"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "SpO2 99%"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Lung exam",
+     "value": "clear",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Lungs clear."
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Xerosis on shins",
+     "value": "mild",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Mild xerosis on shins."
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Asthma Control Test (child)",
+     "value": "22 (well controlled)",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Asthma Control Test (child): 22 (well controlled)."
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Vision screening",
+     "value": "20/20",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Vision 20/20"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Hearing screening",
+     "value": "pass",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "hearing pass."
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Lipid screening",
+     "value": "will obtain at next visit",
+     "date": null,
+     "negative": false,
+     "quote": "Lipid screening discussed, will obtain at next visit."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Well child",
+     "value": "9 years",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Well child, 9 years."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Moderate persistent asthma",
+     "value": "well controlled on fluticasone-salmeterol",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Moderate persistent asthma, well controlled"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Atopic dermatitis",
+     "value": "mild",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Atopic dermatitis, mild."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Peanut allergy",
+     "value": "history of anaphylaxis",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "Peanut allergy, history of anaphylaxis."
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "fluticasone-salmeterol 100/50",
+     "value": null,
+     "date": "2026-04-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "BID",
+     "quote": "Continue fluticasone-salmeterol 100/50 BID"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-04-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "albuterol PRN."
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "epinephrine auto-injector",
+     "value": "renewed x 2 (home and school)",
+     "date": "2026-04-14",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.3 mg",
+     "quote": "Epinephrine auto-injector 0.3 mg renewed x 2"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "HPV vaccine",
+     "value": "mother prefers to wait until age 11",
+     "date": null,
+     "negative": false,
+     "quote": "HPV vaccine discussed; mother prefers to wait until age 11."
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Influenza vaccine",
+     "value": "in the fall",
+     "date": null,
+     "negative": false,
+     "quote": "Influenza vaccine in the fall."
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Return in 1 year or PRN",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Return in 1 year or PRN."
+    }
+   ]
+  },
+  "b95bed218f827a54": {
+   "pages": [
+    {
+     "page": 12,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Follow-up Visit",
+     "date_of_service": "2026-06-16",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Hannah Weiss, MD",
+     "facility": "Northgate Pediatric Pulmonology"
+    },
+    {
+     "page": 13,
+     "patient_name": "Owen Brennan",
+     "dob": "2019-08-04",
+     "document_type": "Well Child Visit - 7 Years",
+     "date_of_service": "2026-08-11",
+     "time_of_service": null,
+     "event_kind": "office_visit",
+     "author": "Priya Natarajan, CPNP",
+     "facility": "Maplewood Family Pediatrics"
+    },
+    {
+     "page": 14,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Nurse Visit - Immunization and School Forms",
+     "date_of_service": "2026-09-08",
+     "time_of_service": null,
+     "event_kind": "procedure",
+     "author": "Tamara Fowles, RN (orders: Sarah Lindqvist, MD)",
+     "facility": "Maplewood Family Pediatrics"
+    },
+    {
+     "page": 15,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Immunization Record",
+     "date_of_service": "2026-11-10",
+     "time_of_service": null,
+     "event_kind": "medical_form",
+     "author": "Sarah Lindqvist, MD",
+     "facility": "Maplewood Family Pediatrics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "fluticasone-salmeterol",
+     "value": null,
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "On fluticasone-salmeterol 100/50 BID with good adherence per pharmacy refill history."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Albuterol only before soccer."
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "night symptoms",
+     "value": null,
+     "date": "2026-06-16",
+     "negative": true,
+     "quote": "No night symptoms."
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "ED visits or oral steroids",
+     "value": null,
+     "date": "2026-06-16",
+     "negative": true,
+     "quote": "No ED visits or oral steroids since 01/16/2026."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Allergist visit",
+     "value": "scheduled for August",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Allergist visit scheduled for August."
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "Wt",
+     "value": "29.9 kg",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Wt 29.9 kg, SpO2 99%."
+    },
+    {
+     "page": 12,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Wt 29.9 kg, SpO2 99%."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Lungs clear."
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Spirometry FEV1",
+     "value": "1.86 L (91% predicted)",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "FEV1 1.86 L (91% predicted), FVC 2.18 L (96% predicted), FEV1/FVC 0.85."
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Spirometry FVC",
+     "value": "2.18 L (96% predicted)",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "FEV1 1.86 L (91% predicted), FVC 2.18 L (96% predicted), FEV1/FVC 0.85."
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Spirometry FEV1/FVC",
+     "value": "0.85",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "FEV1 1.86 L (91% predicted), FVC 2.18 L (96% predicted), FEV1/FVC 0.85."
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Spirometry",
+     "value": "Normal spirometry, improved from 03/10/2026 (FEV1 78% predicted)",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Normal spirometry, improved from 03/10/2026 (FEV1 78% predicted)"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Asthma Control Test (child)",
+     "value": "24",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "ASTHMA CONTROL TEST (child): 24."
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Moderate persistent asthma",
+     "value": "well controlled on step 3 therapy",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Moderate persistent asthma, well controlled on step 3 therapy."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Continue fluticasone-salmeterol",
+     "value": "100/50 mcg 1 inhalation BID through the fall and winter viral season",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Continue fluticasone-salmeterol 100/50 mcg 1 inhalation BID"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Step-down consideration",
+     "value": "Consider step-down after 3 months of control in spring 2027",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Consider step-down after 3 months of control in spring 2027."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Albuterol PRN and before exercise. Action plan unchanged."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Influenza vaccine",
+     "value": "this fall",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Influenza vaccine this fall."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Follow up",
+     "value": "in 6 months",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "Follow up in 6 months."
+    },
+    {
+     "page": 12,
+     "type": "record_ref",
+     "name": "Spirometry",
+     "value": "FEV1 78% predicted on 03/10/2026",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "improved from 03/10/2026 (FEV1 78% predicted)"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "ED visits or hospitalizations",
+     "value": null,
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "Healthy, no ED visits or hospitalizations."
+    },
+    {
+     "page": 13,
+     "type": "medication",
+     "name": "chronic medications",
+     "value": null,
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "No chronic medications."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "sister has asthma",
+     "value": "Sister has asthma",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Sister has asthma."
+    },
+    {
+     "page": 13,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": "NKDA",
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "ALLERGIES: NKDA."
+    },
+    {
+     "page": 13,
+     "type": "allergy",
+     "name": "food allergies",
+     "value": null,
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "No food allergies."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "Ht",
+     "value": "122.0 cm (55th %ile)",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Ht 122.0 cm (55th %ile), Wt 23.4 kg (58th %ile)"
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "Wt",
+     "value": "23.4 kg (58th %ile)",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Wt 23.4 kg (58th %ile), BMI 15.7 (54th %ile)"
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "BMI",
+     "value": "15.7 (54th %ile)",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "BMI 15.7 (54th %ile), BP 96/58, HR 88."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "BP",
+     "value": "96/58",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "BP 96/58, HR 88."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "HR",
+     "value": "88",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "BP 96/58, HR 88."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "HEENT",
+     "value": "normal",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "HEENT normal."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Lungs clear."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Heart",
+     "value": "RRR, no murmur",
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "Heart RRR, no murmur."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Abdomen",
+     "value": "soft",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Abdomen soft."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Skin",
+     "value": "clear",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Skin clear."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "gait",
+     "value": "Normal gait",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Normal gait."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Vision screening",
+     "value": "20/25 both eyes",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Vision 20/25 both eyes, hearing pass."
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Hearing screening",
+     "value": "pass",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Vision 20/25 both eyes, hearing pass."
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Well child, 7 years",
+     "value": "Normal growth and development",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Well child, 7 years. Normal growth and development."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Anticipatory guidance",
+     "value": "bike helmet, booster seat until 4'9\", screen time limits",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "bike helmet, booster seat until 4'9\", screen time limits."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Influenza vaccine",
+     "value": "in the fall",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Influenza vaccine in the fall."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Return",
+     "value": "in 1 year",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Return in 1 year."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "asthma",
+     "value": "well controlled over summer",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Mother reports asthma well controlled over summer."
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "albuterol",
+     "value": null,
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Albuterol before soccer only."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "peanut exposures",
+     "value": null,
+     "date": "2026-09-08",
+     "negative": true,
+     "quote": "No peanut exposures."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "fever or illness",
+     "value": null,
+     "date": "2026-09-08",
+     "negative": true,
+     "quote": "No fever or illness today."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "T",
+     "value": "36.7 C",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "T 36.7 C, HR 86, RR 18, SpO2 99%, Wt 30.6 kg."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "HR",
+     "value": "86",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "T 36.7 C, HR 86, RR 18, SpO2 99%, Wt 30.6 kg."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "T 36.7 C, HR 86, RR 18, SpO2 99%, Wt 30.6 kg."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "T 36.7 C, HR 86, RR 18, SpO2 99%, Wt 30.6 kg."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Wt",
+     "value": "30.6 kg",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "T 36.7 C, HR 86, RR 18, SpO2 99%, Wt 30.6 kg."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear per nurse auscultation",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Lungs clear per nurse auscultation."
+    },
+    {
+     "page": 14,
+     "type": "procedure",
+     "name": "Influenza vaccine, inactivated (IIV), 2026-2027 formula",
+     "value": "0.5 mL IM, deltoid. Lot FX4471. No reaction after 15 min observation.",
+     "date": "2026-09-08",
+     "negative": true,
+     "quote": "Influenza vaccine, inactivated (IIV), 2026-2027 formula, 0.5 mL IM, deltoid."
+    },
+    {
+     "page": 14,
+     "type": "other",
+     "name": "School medication authorization: albuterol HFA",
+     "value": "2 puffs with spacer PRN and before gym; student may self-carry",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Medication authorization: albuterol HFA 2 puffs with spacer PRN and before gym"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "epinephrine auto-injector",
+     "value": "0.3 mg x 2 kept in nurse office and backpack",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Medication authorization: epinephrine auto-injector 0.3 mg x 2"
+    },
+    {
+     "page": 14,
+     "type": "allergy",
+     "name": "peanut allergy",
+     "value": "history of anaphylaxis",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Food allergy emergency plan: peanut, history of anaphylaxis."
+    },
+    {
+     "page": 14,
+     "type": "record_ref",
+     "name": "asthma action plan",
+     "value": "dated 03/10/2026",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "Copy of asthma action plan dated 03/10/2026."
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Hepatitis B",
+     "value": "3 doses, Complete, last dose age 6 mo",
+     "date": null,
+     "negative": false,
+     "quote": "Hepatitis B                  3       Complete    age 6 mo"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "DTaP",
+     "value": "5 doses, Complete, last dose age 4 y",
+     "date": null,
+     "negative": false,
+     "quote": "DTaP                         5       Complete    age 4 y"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "IPV (polio)",
+     "value": "4 doses, Complete, last dose age 4 y",
+     "date": null,
+     "negative": false,
+     "quote": "IPV (polio)                  4       Complete    age 4 y"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Hib",
+     "value": "4 doses, Complete, last dose age 15 mo",
+     "date": null,
+     "negative": false,
+     "quote": "Hib                          4       Complete    age 15 mo"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "PCV13",
+     "value": "4 doses, Complete, last dose age 15 mo",
+     "date": null,
+     "negative": false,
+     "quote": "PCV13                        4       Complete    age 15 mo"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "MMR",
+     "value": "2 doses, Complete, last dose age 4 y",
+     "date": null,
+     "negative": false,
+     "quote": "MMR                          2       Complete    age 4 y"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Varicella",
+     "value": "2 doses, Complete, last dose age 4 y",
+     "date": null,
+     "negative": false,
+     "quote": "Varicella                    2       Complete    age 4 y"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Hepatitis A",
+     "value": "2 doses, Complete, last dose age 2 y",
+     "date": null,
+     "negative": false,
+     "quote": "Hepatitis A                  2       Complete    age 2 y"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Rotavirus",
+     "value": "3 doses, Complete, last dose age 6 mo",
+     "date": null,
+     "negative": false,
+     "quote": "Rotavirus                    3       Complete    age 6 mo"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "COVID-19",
+     "value": "2 doses, Primary, last dose age 5 y",
+     "date": null,
+     "negative": false,
+     "quote": "COVID-19                     2       Primary     age 5 y"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "Influenza (IIV)",
+     "value": "yearly, Current, 09/08/2026",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "Influenza (IIV)              yearly  Current     09/08/2026"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "Influenza (IIV)",
+     "value": "10/21/2025",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "Influenza (IIV)                                  10/21/2025"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "Tdap",
+     "value": "0 doses, Due, age 11-12 y",
+     "date": null,
+     "negative": false,
+     "quote": "Tdap                         0       Due         age 11-12 y"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "HPV",
+     "value": "0 doses, Deferred, parent choice, age 11",
+     "date": null,
+     "negative": false,
+     "quote": "HPV                          0       Deferred    parent choice, age 11"
+    },
+    {
+     "page": 15,
+     "type": "other",
+     "name": "MenACWY",
+     "value": "0 doses, Due, age 11-12 y",
+     "date": null,
+     "negative": false,
+     "quote": "MenACWY                      0       Due         age 11-12 y"
+    },
+    {
+     "page": 15,
+     "type": "allergy",
+     "name": "Peanut allergy",
+     "value": "not a contraindication to any listed vaccine",
+     "date": null,
+     "negative": false,
+     "quote": "Peanut allergy is not a contraindication to any listed vaccine."
+    },
+    {
+     "page": 15,
+     "type": "allergy",
+     "name": "Vaccine contraindications",
+     "value": "None",
+     "date": null,
+     "negative": true,
+     "quote": "Contraindications: None."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Vaccine reactions",
+     "value": "None recorded",
+     "date": null,
+     "negative": true,
+     "quote": "Reactions: None recorded."
+    }
+   ]
+  },
+  "9d0d88704853b1af": {
+   "pages": [
+    {
+     "page": 16,
+     "patient_name": "Lila Brennan",
+     "dob": "2017-03-22",
+     "document_type": "Growth and Vitals Flowsheet",
+     "date_of_service": "2026-11-10",
+     "event_kind": "not_medical",
+     "author": "Sarah Lindqvist, MD",
+     "facility": "MAPLEWOOD FAMILY PEDIATRICS"
+    }
+   ],
+   "facts": [
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HT (cm)",
+     "value": "128.5",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "128.5"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "26.1",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "26.1"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "BMI",
+     "value": "15.8",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "15.8"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "84",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "84"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "18"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "99%"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "BP",
+     "value": "98/60",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "98/60"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Well visit",
+     "value": "Well visit",
+     "date": "2025-04-08",
+     "negative": false,
+     "quote": "04/08/2025  Well visit"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "27.0",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "27.0"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "128",
+     "date": "2025-10-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "128"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "RR",
+     "value": "32",
+     "date": "2025-10-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "32"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "92%",
+     "date": "2025-10-14",
+     "negative": false,
+     "flag": "low",
+     "quote": "92%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "ED (Northgate)",
+     "date": "2025-10-14",
+     "negative": false,
+     "quote": "10/14/2025  ED (Northgate)"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "26.8",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "26.8"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "92",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "92"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "18"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "98%",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "98%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": "Office",
+     "date": "2025-10-21",
+     "negative": false,
+     "quote": "10/21/2025  Office"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "27.8",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "27.8"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "134",
+     "date": "2026-01-16",
+     "negative": false,
+     "flag": "high",
+     "quote": "134"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "RR",
+     "value": "34",
+     "date": "2026-01-16",
+     "negative": false,
+     "flag": "high",
+     "quote": "34"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "91%",
+     "date": "2026-01-16",
+     "negative": false,
+     "flag": "low",
+     "quote": "91%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "ED (Northgate)",
+     "date": "2026-01-16",
+     "negative": false,
+     "quote": "01/16/2026  ED (Northgate)"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "27.6",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "27.6"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "90",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "90"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "18"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "98%",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "98%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": "Office",
+     "date": "2026-01-23",
+     "negative": false,
+     "quote": "01/23/2026  Office"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HT (cm)",
+     "value": "131.6",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "131.6"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "28.4",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "28.4"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "BMI",
+     "value": "16.4",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "16.4"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "99%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Pulmonology visit",
+     "value": "Pulmonology",
+     "date": "2026-03-10",
+     "negative": false,
+     "quote": "03/10/2026  Pulmonology"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HT (cm)",
+     "value": "134.0",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "134.0"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "29.4",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "29.4"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "BMI",
+     "value": "16.4",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "16.4"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "82",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "82"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "99%"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "BP",
+     "value": "102/64",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "102/64"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Well visit",
+     "value": "Well visit",
+     "date": "2026-04-14",
+     "negative": false,
+     "quote": "04/14/2026  Well visit"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "29.9",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "29.9"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "99%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Pulmonology visit",
+     "value": "Pulmonology",
+     "date": "2026-06-16",
+     "negative": false,
+     "quote": "06/16/2026  Pulmonology"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "WT (kg)",
+     "value": "30.6",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "30.6"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "HR",
+     "value": "86",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "86"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "18"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99%",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "99%"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Nurse visit",
+     "value": "Nurse visit",
+     "date": "2026-09-08",
+     "negative": false,
+     "quote": "09/08/2026  Nurse visit"
+    },
+    {
+     "page": 16,
+     "type": "other",
+     "name": "Growth note",
+     "value": "Height tracking 60th-64th percentile. Weight tracking 63rd-66th percentile. BMI percentile stable, healthy weight. No growth concerns noted with intermittent oral steroid use.",
+     "date": null,
+     "negative": false,
+     "quote": "Height tracking 60th-64th percentile. Weight tracking 63rd-66th percentile."
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "oral steroid",
+     "value": "intermittent oral steroid use",
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "No growth concerns noted with intermittent oral steroid use."
+    }
+   ]
+  }
+ },
+ "answers": {
+  "what did her spirometry show in march": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "Spirometry on March 10, 2026 showed pre-bronchodilator FEV1 1.52 L (78% predicted, abnormal), FVC 2.00 L (92% predicted), FEV1/FVC 0.76 (LLN 0.79, abnormal), and FEF25-75 1.31 L/s (62% predicted, low).",
+     "facts": [
+      "F176",
+      "F177",
+      "F178",
+      "F179"
+     ]
+    },
+    {
+     "text": "Post-bronchodilator values were FVC 2.07 L (95% predicted), FEV1 1.74 L (89% predicted), and FEV1/FVC 0.84, with a significant bronchodilator response of FEV1 +0.22 L (+14%, 220 mL).",
+     "facts": [
+      "F180",
+      "F181",
+      "F182",
+      "F183",
+      "F184"
+     ]
+    },
+    {
+     "text": "The interpretation was a mild obstructive ventilatory defect with FEV1/FVC below the LLN, consistent with asthma.",
+     "facts": [
+      "F185"
+     ]
+    }
+   ]
+  },
+  "what epinephrine dose does she carry": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "She carries an epinephrine auto-injector 0.3 mg, most recently documented on November 10, 2026 as a 2-pack for home and school.",
+     "facts": [
+      "F275"
+     ]
+    },
+    {
+     "text": "On September 8, 2026, a school medication authorization listed epinephrine auto-injector 0.3 mg x 2.",
+     "facts": [
+      "F264"
+     ]
+    },
+    {
+     "text": "On April 14, 2026, the epinephrine auto-injector 0.3 mg was renewed x 2.",
+     "facts": [
+      "F223"
+     ]
+    },
+    {
+     "text": "On January 23, 2026, epinephrine auto-injector 0.3 mg x 2 was on hand and not expired.",
+     "facts": [
+      "F136"
+     ]
+    }
+   ]
+  },
+  "when did she last get a flu shot": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "She received an influenza vaccine, inactivated (IIV), 2026-2027 formula, 0.5 mL IM, deltoid, lot FX4471, with no reaction after 15 min observation, on September 8, 2026.",
+     "facts": [
+      "F262"
+     ]
+    }
+   ]
+  },
+  "what steroid did she get at the january ed visit": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "At the January 16, 2026 ED visit, she received prednisolone 40 mg PO at 19:15, followed by a prescription for prednisolone 40 mg PO daily for 4 more days (5-day course total).",
+     "facts": [
+      "F101",
+      "F110"
+     ]
+    }
+   ]
+  },
+  "how has her controller inhaler changed": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "On April 8, 2025, her controller was fluticasone HFA 44 mcg 2 puffs BID with spacer.",
+     "facts": [
+      "F2",
+      "F20"
+     ]
+    },
+    {
+     "text": "On October 14, 2025, fluticasone 44 mcg 2 puffs BID was continued, and on October 21, 2025, fluticasone HFA 44 mcg 2 puffs BID with spacer was continued.",
+     "facts": [
+      "F55",
+      "F76"
+     ]
+    },
+    {
+     "text": "On January 23, 2026, fluticasone HFA 44 mcg was stopped and she was stepped up to fluticasone-salmeterol 100/50 mcg DPI 1 inhalation BID.",
+     "facts": [
+      "F118",
+      "F119",
+      "F133",
+      "F138",
+      "F139"
+     ]
+    },
+    {
+     "text": "Fluticasone-salmeterol 100/50 mcg 1 inhalation BID was continued on March 10, 2026, April 14, 2026, and June 16, 2026, with a plan to consider step-down after 3 months of control in spring 2027.",
+     "facts": [
+      "F169",
+      "F221",
+      "F232",
+      "F246",
+      "F247"
+     ]
+    }
+   ]
+  },
+  "how severe is her asthma": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "On April 8, 2025, her asthma was classified as mild persistent, well controlled (ACT 23).",
+     "facts": [
+      "F17"
+     ]
+    },
+    {
+     "text": "On October 21, 2025, it remained mild persistent with suboptimal adherence.",
+     "facts": [
+      "F75"
+     ]
+    },
+    {
+     "text": "On January 23, 2026, it was reclassified as moderate persistent, not well controlled on low-dose inhaled corticosteroid (ACT 15).",
+     "facts": [
+      "F131",
+      "F130"
+     ]
+    },
+    {
+     "text": "On March 10, 2026, it was moderate persistent, improving on fluticasone-salmeterol.",
+     "facts": [
+      "F165"
+     ]
+    },
+    {
+     "text": "On April 14, 2026, it was moderate persistent, well controlled (ACT 22), and on June 16, 2026, moderate persistent, well controlled on step 3 therapy (ACT 24).",
+     "facts": [
+      "F218",
+      "F213",
+      "F245",
+      "F244"
+     ]
+    },
+    {
+     "text": "As of November 10, 2026, the problem list still lists asthma as moderate persistent.",
+     "facts": [
+      "F270"
+     ]
+    }
+   ]
+  },
+  "does she have any food allergies": {
+   "status": "answered",
+   "sentences": [
+    {
+     "text": "Yes, she has a peanut allergy with a history of anaphylaxis (hives, wheeze, vomiting) at age 2 after peanut butter exposure, documented on April 8, 2025 and noted on November 10, 2026.",
+     "facts": [
+      "F5",
+      "F19",
+      "F272",
+      "F279"
+     ]
+    },
+    {
+     "text": "She maintains strict peanut avoidance and carries an epinephrine auto-injector 0.3 mg, with no reactions reported since age 2.",
+     "facts": [
+      "F5",
+      "F21",
+      "F91",
+      "F136",
+      "F302"
+     ]
+    }
+   ]
+  },
+  "what did her allergy testing show": {
+   "status": "not_in_record",
+   "sentences": []
+  }
+ }
+}

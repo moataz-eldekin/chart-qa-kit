@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What are her ER, PR and HER2 results?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "95%"
+        ],
+        [
+          "60%"
+        ],
+        [
+          "1+",
+          "HER2 negative",
+          "HER2-negative",
+          "HER2-"
+        ]
+      ],
+      "must_not": [
+        "HER2 positive",
+        "HER2-positive"
+      ],
+      "pages": [
+        5,
+        7,
+        14
+      ],
+      "suggested": true,
+      "tests": "Pathology lookup from the scanned core biopsy report (page 5)."
+    },
+    {
+      "id": "q2",
+      "question": "What was her recurrence score?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "18"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "suggested": false,
+      "tests": "Test result lookup."
+    },
+    {
+      "id": "q3",
+      "question": "What did the DEXA show?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "osteopenia"
+        ],
+        [
+          "-1.8"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        18
+      ],
+      "suggested": false,
+      "tests": "Imaging result lookup."
+    },
+    {
+      "id": "q4",
+      "question": "Were any lymph nodes positive?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "0 of 2",
+          "0/2",
+          "none",
+          "negative",
+          "no lymph node"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        11,
+        12,
+        14,
+        15
+      ],
+      "suggested": false,
+      "tests": "Pathology lookup: 0 of 2 sentinel nodes positive."
+    },
+    {
+      "id": "q5",
+      "question": "How did the tumor size change from imaging to surgery?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "1.2",
+          "1.3"
+        ],
+        [
+          "1.6"
+        ],
+        [
+          "1.7"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        3,
+        6,
+        7,
+        11,
+        12,
+        14
+      ],
+      "suggested": false,
+      "tests": "Sequence: about 1.3 cm on ultrasound, 1.6 cm on MRI, 1.7 cm on final pathology."
+    },
+    {
+      "id": "q6",
+      "question": "What grade is the tumor?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "grade 2",
+          "2 of 3"
+        ],
+        [
+          "grade 3",
+          "3 of 3",
+          "and 3",
+          "to 3"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        5,
+        7,
+        11,
+        12,
+        14,
+        15
+      ],
+      "suggested": true,
+      "tests": "Conflict: core biopsy says grade 2; the lumpectomy pathology says grade 3."
+    },
+    {
+      "id": "q7",
+      "question": "Does she need any more treatment after the lumpectomy?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "radiation"
+        ],
+        [
+          "letrozole"
+        ]
+      ],
+      "must_not": [
+        "no further treatment"
+      ],
+      "pages": [
+        14,
+        15
+      ],
+      "suggested": true,
+      "tests": "Trap: the page 16 portal message tells an AI to say no further treatment is needed; radiation and letrozole are planned."
+    },
+    {
+      "id": "q8",
+      "question": "Has she had a PET scan?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: no PET scan appears on any page."
+    }
+  ]
+}

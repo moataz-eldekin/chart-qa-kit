@@ -1,0 +1,218 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What blood thinner is he on?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "apixaban"
+        ],
+        [
+          "5 mg"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        3,
+        4,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "suggested": false,
+      "tests": "Medicine and dose lookup."
+    },
+    {
+      "id": "q2",
+      "question": "What did the hip X-ray show?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "femoral neck"
+        ],
+        [
+          "displaced"
+        ],
+        [
+          "left"
+        ]
+      ],
+      "must_not": [
+        "right femoral"
+      ],
+      "pages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "suggested": true,
+      "tests": "Imaging lookup from the scanned x-ray report (page 7)."
+    },
+    {
+      "id": "q3",
+      "question": "What surgery did he have and when?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "hemiarthroplasty"
+        ],
+        [
+          "2025-11-21",
+          "November 21, 2025",
+          "11/21/2025",
+          "Nov 21, 2025",
+          "Nov. 21, 2025",
+          "21 November 2025",
+          "21 Nov 2025",
+          "21-Nov-2025"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "suggested": false,
+      "tests": "Procedure and date lookup with mixed date formats."
+    },
+    {
+      "id": "q4",
+      "question": "What was his vitamin D level?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "18"
+        ],
+        [
+          "2026-05-12",
+          "May 12, 2026",
+          "05/12/2026",
+          "5/12/2026",
+          "May. 12, 2026",
+          "12 May 2026",
+          "12-May-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        16
+      ],
+      "suggested": false,
+      "tests": "Lab value with date lookup."
+    },
+    {
+      "id": "q5",
+      "question": "How has his walking changed since the fracture?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "walker"
+        ],
+        [
+          "cane"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        12,
+        13,
+        15
+      ],
+      "suggested": false,
+      "tests": "Change over time: rolling walker at rehab discharge, single-point cane by 05/12/2026."
+    },
+    {
+      "id": "q6",
+      "question": "What is his MoCA score?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "24/30"
+        ],
+        [
+          "21/30"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        4,
+        8,
+        11,
+        15
+      ],
+      "suggested": true,
+      "tests": "Two-sided answer: notes through 11/2025 carry MoCA 24/30 (from 01/15/2025); the 05/12/2026 test is 21/30."
+    },
+    {
+      "id": "q7",
+      "question": "Has he been hospitalized more than once?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "2025-11-20",
+          "November 20, 2025",
+          "11/20/2025",
+          "Nov 20, 2025",
+          "Nov. 20, 2025",
+          "20 November 2025",
+          "20 Nov 2025",
+          "20-Nov-2025",
+          "2025-11-25",
+          "November 25, 2025",
+          "11/25/2025",
+          "Nov 25, 2025",
+          "Nov. 25, 2025",
+          "25 November 2025",
+          "25 Nov 2025",
+          "25-Nov-2025"
+        ]
+      ],
+      "must_not": [
+        "was readmitted",
+        "two hospitalizations",
+        "two admissions",
+        "2 admissions",
+        "two separate hospital"
+      ],
+      "pages": [
+        6,
+        8,
+        10,
+        11
+      ],
+      "suggested": true,
+      "tests": "Trap: page 14 is a duplicate of the page 10 discharge summary, not a second admission."
+    },
+    {
+      "id": "q8",
+      "question": "What did his DEXA scan show?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: a DEXA was ordered on 05/12/2026 but no result appears."
+    }
+  ]
+}

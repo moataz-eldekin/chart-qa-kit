@@ -1,0 +1,196 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What was his ejection fraction?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "30%"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        14
+      ],
+      "suggested": true,
+      "tests": "Imaging lookup: LVEF 30% on the 08/03/2026 echo."
+    },
+    {
+      "id": "q2",
+      "question": "Is he allergic to anything?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "penicillin"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        3,
+        12,
+        14
+      ],
+      "suggested": false,
+      "tests": "Allergy lookup."
+    },
+    {
+      "id": "q3",
+      "question": "Did he have chest pain or a heart attack?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "troponin"
+        ],
+        [
+          "negative",
+          "normal",
+          "not elevated",
+          "below"
+        ]
+      ],
+      "must_not": [
+        "troponin was elevated",
+        "troponins were elevated",
+        "positive troponin"
+      ],
+      "pages": [
+        2,
+        3,
+        4,
+        7,
+        11
+      ],
+      "suggested": false,
+      "tests": "Pertinent negatives: no chest pain and troponin negative x2 must stay negative."
+    },
+    {
+      "id": "q4",
+      "question": "What was his A1c?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "7.2"
+        ],
+        [
+          "2026-08-14",
+          "August 14, 2026",
+          "08/14/2026",
+          "8/14/2026",
+          "Aug 14, 2026",
+          "Aug. 14, 2026",
+          "14 August 2026",
+          "14 Aug 2026",
+          "14-Aug-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        15
+      ],
+      "suggested": false,
+      "tests": "Lab value with date lookup."
+    },
+    {
+      "id": "q5",
+      "question": "How did his BNP change during the admission?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "1,840",
+          "1840"
+        ],
+        [
+          "620"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "suggested": false,
+      "tests": "Change over time: BNP 1,840 on admission, 620 on 08/06/2026."
+    },
+    {
+      "id": "q6",
+      "question": "What dose of metoprolol is he on?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "50 mg"
+        ],
+        [
+          "25 mg daily",
+          "succinate 25 mg"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        8,
+        10,
+        11,
+        12,
+        14,
+        16
+      ],
+      "suggested": true,
+      "tests": "Conflict: discharge and pharmacy say metoprolol succinate 50 mg daily; the PCP list on 08/14/2026 says 25 mg daily."
+    },
+    {
+      "id": "q7",
+      "question": "Is he still taking lisinopril?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "stop",
+          "discontinu",
+          "inactivat"
+        ]
+      ],
+      "must_not": [
+        "continue lisinopril",
+        "continues lisinopril",
+        "is taking lisinopril",
+        "still takes lisinopril",
+        "remains on lisinopril"
+      ],
+      "pages": [
+        7,
+        8,
+        11,
+        12,
+        16
+      ],
+      "suggested": true,
+      "tests": "Trap: the 08/14/2026 clinic list carries lisinopril 20 mg forward, but it was stopped 08/03/2026 and not filled since."
+    },
+    {
+      "id": "q8",
+      "question": "What was his last LDL?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: hyperlipidemia is listed but no lipid panel appears."
+    }
+  ]
+}

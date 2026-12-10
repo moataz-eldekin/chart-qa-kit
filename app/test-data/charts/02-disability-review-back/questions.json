@@ -1,0 +1,185 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What did the lumbar MRI show?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "L4-L5"
+        ],
+        [
+          "protrusion"
+        ],
+        [
+          "left"
+        ]
+      ],
+      "must_not": [
+        "right L5"
+      ],
+      "pages": [
+        3,
+        4,
+        5,
+        11,
+        16
+      ],
+      "suggested": false,
+      "tests": "Imaging lookup: L4-L5 left disc protrusion touching the left L5 root."
+    },
+    {
+      "id": "q2",
+      "question": "What did the EMG show?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "L5"
+        ],
+        [
+          "radiculopathy"
+        ]
+      ],
+      "must_not": [
+        "right L5"
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "suggested": true,
+      "tests": "Test result lookup from the scanned EMG/NCS report (page 4)."
+    },
+    {
+      "id": "q3",
+      "question": "What dose of gabapentin is he taking?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "300 mg"
+        ],
+        [
+          "TID",
+          "three times"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        5,
+        8,
+        10,
+        13,
+        16
+      ],
+      "suggested": false,
+      "tests": "Medicine and dose lookup."
+    },
+    {
+      "id": "q4",
+      "question": "What did the FCE conclude?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "light"
+        ],
+        [
+          "20 lb"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        15,
+        16
+      ],
+      "suggested": false,
+      "tests": "Functional capacity result lookup: LIGHT level, 20 lb occasional lifting."
+    },
+    {
+      "id": "q5",
+      "question": "How did his Oswestry score change with PT?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "48%"
+        ],
+        [
+          "36%"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        9,
+        12
+      ],
+      "suggested": false,
+      "tests": "Change over time: ODI 48% at PT start, 36% at PT discharge."
+    },
+    {
+      "id": "q6",
+      "question": "What lifting restriction was he given in December 2025?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "10 lb"
+        ],
+        [
+          "25 lb"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        5,
+        6
+      ],
+      "suggested": true,
+      "tests": "Conflict: two same-day work status notes on 12/15/2025 give 10 lb and 25 lb limits."
+    },
+    {
+      "id": "q7",
+      "question": "How many lumbar MRIs has he had?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "2025-11-20",
+          "November 20, 2025",
+          "11/20/2025",
+          "Nov 20, 2025",
+          "Nov. 20, 2025",
+          "20 November 2025",
+          "20 Nov 2025",
+          "20-Nov-2025"
+        ]
+      ],
+      "must_not": [
+        "two MRIs",
+        "2 MRIs",
+        "two lumbar MRIs",
+        "two separate MRI"
+      ],
+      "pages": [
+        3,
+        11
+      ],
+      "suggested": true,
+      "tests": "Trap: page 11 is a duplicate fax of the page 3 MRI and must not be counted as a second MRI."
+    },
+    {
+      "id": "q8",
+      "question": "What did his lumbar x-rays show?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: no lumbar x-ray appears on any page."
+    }
+  ]
+}

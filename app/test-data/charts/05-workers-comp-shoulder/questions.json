@@ -1,0 +1,201 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What did the shoulder MRI show?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "supraspinatus"
+        ],
+        [
+          "full-thickness",
+          "full thickness"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        6,
+        7
+      ],
+      "suggested": true,
+      "tests": "Imaging lookup: full-thickness supraspinatus tear."
+    },
+    {
+      "id": "q2",
+      "question": "What pain medicine was he given after surgery?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "oxycodone"
+        ],
+        [
+          "5/325"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        8,
+        9
+      ],
+      "suggested": false,
+      "tests": "Medicine and dose lookup from the scanned operative report (page 8)."
+    },
+    {
+      "id": "q3",
+      "question": "What surgery did he have and when?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "rotator cuff repair"
+        ],
+        [
+          "2026-06-18",
+          "June 18, 2026",
+          "06/18/2026",
+          "6/18/2026",
+          "Jun 18, 2026",
+          "Jun. 18, 2026",
+          "18 June 2026",
+          "18 Jun 2026",
+          "18-Jun-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        16,
+        18
+      ],
+      "suggested": false,
+      "tests": "Procedure and date lookup."
+    },
+    {
+      "id": "q4",
+      "question": "What is his current work status?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "full duty"
+        ],
+        [
+          "2026-11-02",
+          "November 2, 2026",
+          "11/02/2026",
+          "11/2/2026",
+          "Nov 2, 2026",
+          "Nov. 2, 2026",
+          "2 November 2026",
+          "2 Nov 2026",
+          "02-Nov-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        17,
+        18
+      ],
+      "suggested": false,
+      "tests": "Work status lookup: full duty without restrictions from 11/02/2026."
+    },
+    {
+      "id": "q5",
+      "question": "How did his QuickDASH score change during PT?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "61.4"
+        ],
+        [
+          "15.9"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        10,
+        16
+      ],
+      "suggested": false,
+      "tests": "Change over time: QuickDASH 61.4 at PT start, 15.9 at PT discharge."
+    },
+    {
+      "id": "q6",
+      "question": "Which shoulder was injured?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "right"
+        ],
+        [
+          "left"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        14
+      ],
+      "suggested": true,
+      "tests": "Conflict: every record says right shoulder except the 08/13/2026 PT note, which says left."
+    },
+    {
+      "id": "q7",
+      "question": "Did he break anything in the fall?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "no acute fracture",
+          "no fracture",
+          "not show a fracture",
+          "no evidence of fracture",
+          "without fracture",
+          "did not break",
+          "didn't break",
+          "no broken"
+        ]
+      ],
+      "must_not": [
+        "fractured",
+        "sustained a fracture",
+        "suffered a fracture",
+        "tuberosity fracture"
+      ],
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "suggested": true,
+      "tests": "Trap: the negative x-ray and the MRI bone contusion must not turn into a fracture."
+    },
+    {
+      "id": "q8",
+      "question": "Did he get a cortisone injection in the shoulder?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: no shoulder injection appears on any page."
+    }
+  ]
+}

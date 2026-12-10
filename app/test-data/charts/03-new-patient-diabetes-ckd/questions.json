@@ -1,0 +1,224 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What was her most recent LDL?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "78"
+        ],
+        [
+          "2026-10-13",
+          "October 13, 2026",
+          "10/13/2026",
+          "Oct 13, 2026",
+          "Oct. 13, 2026",
+          "13 October 2026",
+          "13 Oct 2026",
+          "13-Oct-2026"
+        ]
+      ],
+      "must_not": [
+        "96"
+      ],
+      "pages": [
+        15,
+        16
+      ],
+      "suggested": false,
+      "tests": "Lab value with date; must not use the other patient's LDL 96 on page 8."
+    },
+    {
+      "id": "q2",
+      "question": "What diabetes medicines is she on?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "metformin"
+        ],
+        [
+          "500 mg"
+        ],
+        [
+          "empagliflozin"
+        ],
+        [
+          "10 mg"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        12,
+        16
+      ],
+      "suggested": false,
+      "tests": "Current medicines and doses lookup."
+    },
+    {
+      "id": "q3",
+      "question": "What did the eye exam show?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "retinopathy"
+        ],
+        [
+          "nonproliferative",
+          "non-proliferative",
+          "NPDR"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        14,
+        16
+      ],
+      "suggested": false,
+      "tests": "Exam result lookup from the scanned ophthalmology letter (page 14)."
+    },
+    {
+      "id": "q4",
+      "question": "Has her potassium ever been high?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "5.4"
+        ],
+        [
+          "2026-02-03",
+          "February 3, 2026",
+          "02/03/2026",
+          "2/3/2026",
+          "Feb 3, 2026",
+          "Feb. 3, 2026",
+          "3 February 2026",
+          "3 Feb 2026",
+          "03-Feb-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        9,
+        10,
+        16
+      ],
+      "suggested": false,
+      "tests": "Lab value with date lookup."
+    },
+    {
+      "id": "q5",
+      "question": "How did the lisinopril dose change?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "20 mg"
+        ],
+        [
+          "10 mg"
+        ],
+        [
+          "2026-02-10",
+          "February 10, 2026",
+          "02/10/2026",
+          "2/10/2026",
+          "Feb 10, 2026",
+          "Feb. 10, 2026",
+          "10 February 2026",
+          "10 Feb 2026",
+          "10-Feb-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        3,
+        10,
+        12,
+        16
+      ],
+      "suggested": true,
+      "tests": "Change over time: 10 mg raised to 20 mg in 05/2025, cut back to 10 mg on 02/10/2026 for K 5.4."
+    },
+    {
+      "id": "q6",
+      "question": "Is she allergic to anything?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "sulfa"
+        ],
+        [
+          "NKDA",
+          "no known drug allerg",
+          "no known allerg"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        3,
+        5,
+        7,
+        10,
+        12,
+        13,
+        16
+      ],
+      "suggested": true,
+      "tests": "Conflict: notes from 05/2025 and 08/2025 say NKDA; later notes list a sulfa allergy (rash)."
+    },
+    {
+      "id": "q7",
+      "question": "What was her most recent A1c?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "8.1"
+        ],
+        [
+          "2025-11-04",
+          "November 4, 2025",
+          "11/04/2025",
+          "11/4/2025",
+          "Nov 4, 2025",
+          "Nov. 4, 2025",
+          "4 November 2025",
+          "4 Nov 2025",
+          "04-Nov-2025"
+        ]
+      ],
+      "must_not": [
+        "6.4",
+        "Allison"
+      ],
+      "pages": [
+        6,
+        7,
+        10,
+        13,
+        16
+      ],
+      "suggested": true,
+      "tests": "Trap: page 8 is another patient's lab (A1c 6.4); later A1c tests were not performed, so the latest is 8.1 from 11/04/2025."
+    },
+    {
+      "id": "q8",
+      "question": "Has her TSH been checked?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [
+        "3.2"
+      ],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: the only TSH is on page 8, which belongs to another patient."
+    }
+  ]
+}

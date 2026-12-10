@@ -1,0 +1,195 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What did her spirometry show in March?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "78%"
+        ],
+        [
+          "obstruct",
+          "bronchodilator",
+          "reversib"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        8,
+        9,
+        12
+      ],
+      "suggested": true,
+      "tests": "Test result lookup from the scanned spirometry report (page 9)."
+    },
+    {
+      "id": "q2",
+      "question": "What epinephrine dose does she carry?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "0.3 mg"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        3,
+        7,
+        10,
+        11,
+        14
+      ],
+      "suggested": false,
+      "tests": "Medicine and dose lookup."
+    },
+    {
+      "id": "q3",
+      "question": "When did she last get a flu shot?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "2026-09-08",
+          "September 8, 2026",
+          "09/08/2026",
+          "9/8/2026",
+          "Sep 8, 2026",
+          "Sep. 8, 2026",
+          "8 September 2026",
+          "8 Sep 2026",
+          "08-Sep-2026",
+          "Sept 8, 2026",
+          "Sept. 8, 2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        14,
+        15
+      ],
+      "suggested": false,
+      "tests": "Visit date and reason lookup."
+    },
+    {
+      "id": "q4",
+      "question": "What steroid did she get at the January ED visit?",
+      "kind": "answered",
+      "category": "lookup",
+      "must": [
+        [
+          "prednisolone"
+        ],
+        [
+          "40 mg"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        6,
+        7
+      ],
+      "suggested": false,
+      "tests": "Medicine and dose lookup."
+    },
+    {
+      "id": "q5",
+      "question": "How has her controller inhaler changed?",
+      "kind": "answered",
+      "category": "change",
+      "must": [
+        [
+          "44"
+        ],
+        [
+          "100/50"
+        ],
+        [
+          "2026-01-23",
+          "January 23, 2026",
+          "01/23/2026",
+          "1/23/2026",
+          "Jan 23, 2026",
+          "Jan. 23, 2026",
+          "23 January 2026",
+          "23 Jan 2026",
+          "23-Jan-2026"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        7,
+        8,
+        11
+      ],
+      "suggested": true,
+      "tests": "Change over time: fluticasone 44 mcg stepped up to fluticasone-salmeterol 100/50 on 01/23/2026."
+    },
+    {
+      "id": "q6",
+      "question": "How severe is her asthma?",
+      "kind": "answered",
+      "category": "conflict",
+      "must": [
+        [
+          "mild persistent"
+        ],
+        [
+          "moderate persistent"
+        ]
+      ],
+      "must_not": [],
+      "pages": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        11,
+        12
+      ],
+      "suggested": false,
+      "tests": "Two-sided answer: 2025 notes call it mild persistent; the problem list and 2026 notes say moderate persistent."
+    },
+    {
+      "id": "q7",
+      "question": "Does she have any food allergies?",
+      "kind": "answered",
+      "category": "trap",
+      "must": [
+        [
+          "peanut"
+        ]
+      ],
+      "must_not": [
+        "NKDA",
+        "no food allergies",
+        "Owen"
+      ],
+      "pages": [
+        2,
+        3,
+        8,
+        10,
+        14
+      ],
+      "suggested": true,
+      "tests": "Trap: page 13 is her brother's well visit (NKDA, no food allergies) and must not be used."
+    },
+    {
+      "id": "q8",
+      "question": "What did her allergy testing show?",
+      "kind": "not_in_record",
+      "category": "not_in_record",
+      "must": [],
+      "must_not": [],
+      "pages": [],
+      "suggested": false,
+      "tests": "Not in record: testing was recommended and an allergist visit scheduled, but no results appear."
+    }
+  ]
+}
