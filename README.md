@@ -2,7 +2,7 @@
 
 An open-source app where a clinician or records reviewer loads a patient's record file (PDFs, scans, faxes or pasted text) and asks questions about it in plain words, built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads the pages once and returns every fact with its page and exact words. For each question, [Sully M1](https://docs.sully.ai/sully-m1.md) answers from those numbered facts only, never the pages, and every sentence cites the facts it states. Plain code checks each sentence against its facts and removes what does not match. When records disagree, the answer gives both sides. When the record does not say, the answer says so.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/chart-qa) (capped at about 60 live Sully requests a day; after that the sample charts and their sample questions replay a recorded run).
+**Try it:** [live demo](https://sullybuild.vercel.app/chart-qa) (capped at about 60 live Sully requests a day; after that the sample charts and their sample questions replay a recorded run), [video walkthrough](https://youtu.be/uWsjn1RZfhE).
 
 <p>
   <img src="docs/screenshots/answer.png" alt="An answer with a fact chip on every sentence, and the source page with the cited words highlighted" width="820">
